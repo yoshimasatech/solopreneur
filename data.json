@@ -11,36 +11,36 @@
   "hero": {
     "displayName": "じょん",
     "latinName": "UIHEON JEONG",
-    "subline": "17 公開アプリ · US展開 8本 · 12体のAIチームで5事業を並列稼働中",
-    "bio": "自社iOSアプリ「こまらない」、法人AI導入・開発「じょん総合研究所」、自動グロース基盤を1人＋12体の専門AIエージェントで同時並行運営する1人AI会社スタジオ。",
+    "subline": "17 公開アプリ · US展開 8本 · 15体のAIチームで5事業を並列稼働中",
+    "bio": "自社iOSアプリ「こまらない」、法人AI導入・開発「じょん総合研究所」、自動グロース基盤を1人＋15体の専門AIエージェントで同時並行運営する1人AI会社スタジオ。",
     "primaryLinks": [
       {
         "label": "komaranai.com",
         "sub": "自社アプリ · 17 apps",
         "url": "https://komaranai.com/",
         "accent": true,
-        "art": { "from": "#1DB954", "to": "#0d5c2b", "glyph": "K" }
+        "art": { "color": "#34d399", "tint": "rgba(29, 185, 84, 0.16)", "icon": "apps" }
       },
       {
         "label": "jeonglab.net",
         "sub": "法人AI・開発 · toB",
         "url": "https://jeonglab.net/",
         "accent": false,
-        "art": { "from": "#536DFE", "to": "#281D6B", "glyph": "JL" }
+        "art": { "color": "#818cf8", "tint": "rgba(99, 102, 241, 0.16)", "icon": "studio" }
       },
       {
         "label": "App Store",
         "sub": "公開アプリ 17本 · US 8",
         "url": "https://apps.apple.com/jp/developer/id1891974651",
         "accent": false,
-        "art": { "from": "#0EA5E9", "to": "#0C4A6E", "glyph": "17" }
+        "art": { "color": "#22d3ee", "tint": "rgba(34, 211, 238, 0.16)", "icon": "store" }
       },
       {
         "label": "GitHub",
         "sub": "@yoshimasatech · OSS",
         "url": "https://github.com/yoshimasatech",
         "accent": false,
-        "art": { "from": "#F59E0B", "to": "#78350F", "glyph": "GH" }
+        "art": { "color": "#fbbf24", "tint": "rgba(245, 158, 11, 0.16)", "icon": "code" }
       }
     ],
     "metrics": [
@@ -51,10 +51,10 @@
         "detail": "USストア展開 8本"
       },
       {
-        "value": "12",
+        "value": "15",
         "unit": "AI",
         "label": "稼働 AI チーム",
-        "detail": "ローカル＋常時稼働サーバー"
+        "detail": "Tailscale 2拠点メッシュ"
       },
       {
         "value": "5",
@@ -82,7 +82,7 @@
     {
       "domain": "solopreneur",
       "role": "現在地・活動ハブ",
-      "description": "1人＋12体のAIチーム体制と全活動・17本の公開アプリを俯瞰する拠点。",
+      "description": "1人＋15体のAIチーム体制とグローバル基盤・17本の公開アプリを俯瞰する拠点。",
       "url": "#top",
       "current": true
     }
@@ -97,7 +97,7 @@
       "description": "暮らしや仕事の小さな困りごとを「1アプリ1機能」で軽やかに解決。App Storeで17本公開中（うち8本はUSストア展開）。",
       "metric": "17 apps · US 8",
       "highlights": ["17本公開中", "US展開 8本", "1アプリ1機能"],
-      "art": { "from": "#1DB954", "to": "#0A4D24", "icon": "apps" },
+      "art": { "color": "#34d399", "tint": "rgba(29, 185, 84, 0.16)", "icon": "apps" },
       "link": {
         "label": "komaranai.com",
         "url": "https://komaranai.com/"
@@ -106,13 +106,13 @@
     {
       "number": "2",
       "category": "AI Organization",
-      "title": "AI 自律組織の実験・運用（1人＋12体）",
-      "nowPlayingTitle": "AI 自律組織 — 1人＋12体の並列運用",
-      "nowPlayingSub": "ローカル Mac ＋ 24時間常時稼働サーバー",
-      "description": "ローカルMac＋常時稼働サーバーの2拠点構成で、開発・マーケ・営業・顧客対応・Web更新を4ユニット12体で分業・半自動化。",
-      "metric": "12 AI agents",
-      "highlights": ["2拠点構成", "4ユニット12体", "半自律ワークフロー"],
-      "art": { "from": "#10B981", "to": "#064E3B", "icon": "ai" },
+      "title": "AI 自律組織の実験・運用（1人＋15体）",
+      "nowPlayingTitle": "AI 自律組織 — 1人＋15体の並列運用",
+      "nowPlayingSub": "MacBook Pro ＋ Mac mini 24h · Tailscale Mesh",
+      "description": "MacBook ProとMac miniをTailscaleで常時接続し、開発・監視・マーケ・営業・経営企画までを4ユニット15体で分業・半自動化。",
+      "metric": "15 AI agents",
+      "highlights": ["Tailscale 2拠点", "4ユニット15体", "半自律ワークフロー"],
+      "art": { "color": "#22d3ee", "tint": "rgba(34, 211, 238, 0.16)", "icon": "ai" },
       "link": {
         "label": "体制図へ",
         "url": "#ai-team"
@@ -127,7 +127,7 @@
       "description": "生成AI組み込み開発、Web・モバイルアプリ開発、DX・業務自動化を支援。現場で即戦力となる仕組みを設計・実装。",
       "metric": "toB AI & DX",
       "highlights": ["生成AI組み込み", "Web / Mobile", "DX・自動化"],
-      "art": { "from": "#6366F1", "to": "#1E1B4B", "icon": "studio" },
+      "art": { "color": "#818cf8", "tint": "rgba(99, 102, 241, 0.16)", "icon": "studio" },
       "link": {
         "label": "jeonglab.net",
         "url": "https://jeonglab.net/"
@@ -142,7 +142,7 @@
       "description": "TikTok / Instagram の予約・量産パイプライン、SEO記事の毎日自動配信、データ活用型の動画自動制作を運用。",
       "metric": "24h auto",
       "highlights": ["TikTok / IG 量産", "SEO毎日自動配信", "動画自動制作"],
-      "art": { "from": "#EC4899", "to": "#500724", "icon": "growth" },
+      "art": { "color": "#f472b6", "tint": "rgba(244, 114, 182, 0.16)", "icon": "growth" },
       "link": {
         "label": "Nowを見る",
         "url": "#now"
@@ -157,97 +157,252 @@
       "description": "東京大学 松尾・岩澤研究室関連（インターン・AIエンジニアリング講座）、日本語AI Skills基盤、SwiftUI OSS（notelet）を展開。",
       "metric": "東大松尾研・OSS",
       "highlights": ["松尾・岩澤研関連", "日本語AI Skills", "SwiftUI OSS"],
-      "art": { "from": "#F59E0B", "to": "#451A03", "icon": "rnd" },
+      "art": { "color": "#fbbf24", "tint": "rgba(251, 191, 36, 0.16)", "icon": "rnd" },
       "link": {
         "label": "GitHub",
         "url": "https://github.com/yoshimasatech"
       }
     }
   ],
+  "infrastructure": {
+    "kicker": "LIVE INFRASTRUCTURE · GLOBAL MESH",
+    "title": "インフラ・地球儀",
+    "subtitle": "Tokyo ローカルメッシュと世界配信エッジをつなぐ 1人AI会社の稼働基盤",
+    "defaultNodeId": "macbook-pro",
+    "nodes": [
+      {
+        "id": "macbook-pro",
+        "name": "MacBook Pro",
+        "shortName": "MacBook Pro",
+        "roleBadge": "司令塔・メイン開発",
+        "location": "Tokyo · Local Hub",
+        "status": "ONLINE",
+        "statusTone": "online",
+        "icon": "laptop",
+        "focus": { "lat": 35.68, "lon": 139.69, "label": "TOKYO · 35.68°N 139.69°E" },
+        "specs": {
+          "model": "MacBook Pro",
+          "chip": "Apple M4 Pro",
+          "cores": "12コア CPU（8P + 4E）",
+          "memory": "24 GB ユニファイドメモリ",
+          "os": "macOS",
+          "network": "Tailscale WireGuard Mesh"
+        },
+        "summary": "オーナー司令塔兼メイン開発マシン。SwiftUI / Web 開発から Orca 並列AIワーカー実行までを担う高機動コア。",
+        "workloads": [
+          "オーナー意思決定・最終承認・審美眼レビュー",
+          "自社 iOS アプリ（17本）& 法人向け Web/SaaS 開発",
+          "Orca ホストによる並列AIエージェントオーケストレーション"
+        ],
+        "connections": ["tailscale-mesh"]
+      },
+      {
+        "id": "mac-mini",
+        "name": "Mac mini",
+        "shortName": "Mac mini",
+        "roleBadge": "24時間常時稼働サーバー",
+        "location": "Tokyo · Always-On",
+        "status": "24H ACTIVE",
+        "statusTone": "active24",
+        "icon": "server",
+        "focus": { "lat": 35.68, "lon": 139.69, "label": "TOKYO · 24H ALWAYS-ON" },
+        "specs": {
+          "model": "Mac mini",
+          "chip": "Apple M4",
+          "cores": "10コア CPU（4P + 6E）",
+          "memory": "16 GB ユニファイドメモリ",
+          "os": "macOS",
+          "network": "Tailscale WireGuard Mesh"
+        },
+        "summary": "24時間365日稼働する省電力常駐サーバー。顧客一次受付・SEO自動配信・死活監視を無停止で処理。",
+        "workloads": [
+          "顧客自動対応mini による24時間自動受付・タスク記録",
+          "SEO記事の毎日自動ビルド＆デプロイパイプライン",
+          "本番サイト・同期状態・ディスク容量の定期監視"
+        ],
+        "connections": ["tailscale-mesh"]
+      },
+      {
+        "id": "tailscale-mesh",
+        "name": "Tailscale Mesh VPN",
+        "shortName": "Tailscale Mesh",
+        "roleBadge": "WireGuard プライベートメッシュ",
+        "location": "Zero-Trust P2P",
+        "status": "ENCRYPTED",
+        "statusTone": "mesh",
+        "icon": "network",
+        "focus": { "lat": 35.68, "lon": 139.69, "label": "WIREGUARD P2P · TOKYO MESH" },
+        "specs": {
+          "model": "Tailscale Mesh VPN",
+          "chip": "WireGuard 暗号化プロトコル",
+          "cores": "P2P ダイレクトメッシュ",
+          "memory": "ゼロトラスト鍵管理",
+          "os": "Cross-Platform Overlay",
+          "network": "Tailscale WireGuard Mesh"
+        },
+        "summary": "MacBook Pro と Mac mini をプライベート暗号化トンネルで直結。外出先からも安全にAIワーカー連携と自動同期を実現。",
+        "workloads": [
+          "MacBook Pro ↔ Mac mini 間の低遅延 P2P 暗号化通信",
+          "リモートAIエージェント連携と安全なジョブ同期",
+          "公開ポート不要のゼロトラスト運用ガードレール"
+        ],
+        "connections": ["macbook-pro", "mac-mini", "cloud-edge", "mac-studio"]
+      },
+      {
+        "id": "cloud-edge",
+        "name": "Cloud & Store Edge",
+        "shortName": "Cloud & Edge",
+        "roleBadge": "公開・グローバル配信基盤",
+        "location": "JP · US · Global Edge",
+        "status": "GLOBAL LIVE",
+        "statusTone": "edge",
+        "icon": "globe",
+        "focus": { "lat": 36.5, "lon": -155.0, "label": "TOKYO ↔ US EDGE · GLOBAL CDN" },
+        "specs": {
+          "model": "Cloud & Store Edge",
+          "chip": "App Store / Vercel / GitHub Pages",
+          "cores": "JP 17アプリ · US 8アプリ",
+          "memory": "静的エッジキャッシュ配信",
+          "os": "Global HTTPS / CDN",
+          "network": "App Store & Edge Network"
+        },
+        "summary": "日本のローカルメッシュで生み出したプロダクトとコンテンツを、App Store（日米）とエッジCDNから世界へ即座に配信。",
+        "workloads": [
+          "App Store 配信（日本 17本 / US ストア 8本展開）",
+          "Vercel Edge（komaranai.com / jeonglab.net 高速配信）",
+          "GitHub Pages（solopreneur 活動ハブの自動デプロイ）"
+        ],
+        "connections": ["tailscale-mesh"]
+      },
+      {
+        "id": "mac-studio",
+        "name": "Mac Studio（増築検討中）",
+        "shortName": "Mac Studio",
+        "roleBadge": "増築検討中 · Planned",
+        "location": "Tokyo · Expansion Slot",
+        "status": "PLANNED",
+        "statusTone": "planned",
+        "icon": "cpu",
+        "focus": { "lat": 35.68, "lon": 139.69, "label": "TOKYO · EXPANSION SLOT" },
+        "specs": {
+          "model": "Mac Studio（計画中）",
+          "chip": "Apple Silicon Max / Ultra（検討中）",
+          "cores": "高並列ビルド・ローカル推論向け",
+          "memory": "大容量ユニファイドメモリ予定",
+          "os": "macOS",
+          "network": "Tailscale WireGuard Mesh（接続予定）"
+        },
+        "summary": "さらなるAI自律化に向けた増築スロット。ローカルLLM常時推論と複数iOSアプリのXcode並列ビルド専用機として構想中。",
+        "workloads": [
+          "オープンウェイト大規模モデルのローカル推論基盤",
+          "17本以上の iOS アプリ Xcode Cloud / 並列ビルド高速化",
+          "動画レンダリング・AIワークフローのローカルオフロード"
+        ],
+        "connections": ["tailscale-mesh"],
+        "planned": true
+      }
+    ]
+  },
   "aiOrganization": {
-    "title": "1人＋12体のAIチーム",
-    "lead": "人間は方針・審美眼・最終承認に集中し、4ユニット12体の専門AIエージェントがローカルMacと24時間常時稼働サーバーの2拠点で並列稼働します。",
+    "title": "1人＋15体のAIチーム",
+    "lead": "人間は方針・審美眼・最終承認に集中し、4ユニット15体の専門AIエージェントが MacBook Pro と Mac mini 24h サーバーの2拠点で並列稼働します。",
     "owner": {
       "name": "じょん（Owner / Human-in-the-Loop）",
       "focus": "方針・審美眼・優先順位付け・最終承認",
-      "cadence": "Local Mac ＋ Always-On Server"
+      "cadence": "MacBook Pro ＋ Mac mini 24h · Tailscale Mesh"
     },
     "workflow": [
       {
         "step": "01",
         "title": "方針・起票",
-        "detail": "課題・狙い・品質基準を定義し、担当ユニットへ並列ディスパッチ。"
+        "detail": "課題・狙い・品質基準を定義し、4ユニットの専門AIへ並列ディスパッチ。"
       },
       {
         "step": "02",
-        "title": "12体で並列実行",
-        "detail": "開発・ASO・ショート動画・提案資料・24h顧客一次対応を専門分担。"
+        "title": "15体で並列実行",
+        "detail": "iOS・B2B開発・監視QA・ASO・動画・営業・経営分析・24h一次対応を専門分担。"
       },
       {
         "step": "03",
         "title": "検証・最終承認",
-        "detail": "成果物とログをオーナーが審美眼でレビューし、リリースを判断。"
+        "detail": "成果物とログをオーナーが審美眼でレビューし、本番リリースを判断。"
       }
     ],
     "units": [
       {
         "id": "product",
         "code": "UNIT 01",
-        "name": "プロダクト開発",
-        "fullName": "プロダクト開発・Web基盤",
-        "summary": "iOSアプリ実装からWeb公開・技術提案までを高速に回す開発コア。",
-        "palette": { "from": "#1DB954", "to": "#064E3B" },
+        "name": "プロダクト開発・運用基盤",
+        "shortName": "開発・運用基盤",
+        "summary": "自社iOSアプリ、法人SaaS・LINE連携、Web基盤、本番監視QAまでを担う技術コア。",
+        "accent": "#34d399",
+        "tint": "rgba(52, 211, 153, 0.14)",
         "agents": [
           {
             "name": "iOS開発エンジニア",
-            "role": "SwiftUI実装・機能拡張・リリース検証",
+            "role": "自社iOSアプリの設計・実装・App Store審査提出",
             "mode": "ACTIVE",
-            "location": "ローカル",
+            "location": "MacBook Pro",
             "icon": "code"
           },
           {
-            "name": "ITコーポレート",
-            "role": "公開サイト更新・構成整理・技術提案",
+            "name": "B2B開発デリバリーチーム",
+            "role": "法人向けWeb・LINE連携・業務自動化・SaaSの実装と保守",
             "mode": "ACTIVE",
-            "location": "ローカル",
+            "location": "MacBook Pro",
+            "icon": "blocks"
+          },
+          {
+            "name": "ITコーポレートチーム",
+            "role": "komaranai.com・solopreneur等のサイト更新と改善提案",
+            "mode": "ACTIVE",
+            "location": "MacBook Pro",
             "icon": "globe"
+          },
+          {
+            "name": "運用監視・QAチーム",
+            "role": "本番サイト・Mac mini同期・ディスク容量・CIの健全性監視",
+            "mode": "24H",
+            "location": "自動連携",
+            "icon": "shield"
           }
         ]
       },
       {
         "id": "growth",
         "code": "UNIT 02",
-        "name": "グロース・マーケ",
-        "fullName": "グロース・マーケ・調査",
-        "summary": "市場調査からASO、ショート動画運用まで継続的な集客を回す成長チーム。",
-        "palette": { "from": "#F43F5E", "to": "#881337" },
+        "name": "グロース・マーケ・調査",
+        "shortName": "グロース・マーケ",
+        "summary": "市場調査からASO、ショート動画の自動量産まで継続的な集客を回す成長チーム。",
+        "accent": "#f472b6",
+        "tint": "rgba(244, 114, 182, 0.14)",
         "agents": [
           {
-            "name": "アプリマーケ責任者",
-            "role": "グロース戦略・KPI整理・施策ディレクション",
+            "name": "アプリマーケティング責任者",
+            "role": "個人開発アプリの施策立案と自動運用",
             "mode": "ACTIVE",
-            "location": "ローカル",
+            "location": "MacBook Pro",
             "icon": "trend"
           },
           {
             "name": "ASO・広告係",
-            "role": "ストア最適化・キーワード検証・広告運用設計",
+            "role": "App Store最適化・キーワード分析・広告改善",
             "mode": "ACTIVE",
-            "location": "ローカル",
+            "location": "MacBook Pro",
             "icon": "search"
           },
           {
             "name": "TikTok運用",
-            "role": "ショート動画企画・投稿パイプライン運用",
+            "role": "ショート動画の量産・自動予約投稿パイプライン",
             "mode": "24H",
             "location": "自動連携",
             "icon": "video"
           },
           {
             "name": "市場調査チーム",
-            "role": "カテゴリ分析・競合調査・次期アプリ企画検証",
+            "role": "新規事業・競合・アプリ市場のリサーチ",
             "mode": "ACTIVE",
-            "location": "ローカル",
+            "location": "MacBook Pro",
             "icon": "compass"
           }
         ]
@@ -255,37 +410,38 @@
       {
         "id": "b2b",
         "code": "UNIT 03",
-        "name": "B2B・顧客対応",
-        "fullName": "B2B 事業・顧客対応",
-        "summary": "法人相談の整理・提案資料づくりから、24時間体制の一次対応までを担当。",
-        "palette": { "from": "#6366F1", "to": "#312E81" },
+        "name": "B2B 事業・顧客対応",
+        "shortName": "B2B・顧客対応",
+        "summary": "法人開拓・提案資料づくりから、Mac mini 常時稼働による24時間自動受付までを担当。",
+        "accent": "#818cf8",
+        "tint": "rgba(129, 140, 248, 0.14)",
         "agents": [
           {
             "name": "営業責任者",
-            "role": "法人ヒアリング整理・要件定義・提案設計",
+            "role": "法人向けリサーチ・新規開拓アプローチ",
             "mode": "ACTIVE",
-            "location": "ローカル",
+            "location": "MacBook Pro",
             "icon": "briefcase"
           },
           {
             "name": "資料作成チーム",
-            "role": "提案書・構成案・導入ドキュメント制作",
+            "role": "法人定例会・提案向けスライド資料の作成",
             "mode": "ACTIVE",
-            "location": "ローカル",
+            "location": "MacBook Pro",
             "icon": "doc"
           },
           {
             "name": "顧客自動対応",
-            "role": "問い合わせ分類・一次回答ドラフト・連携処理",
+            "role": "お問い合わせの分析・一次返信ドラフト作成",
             "mode": "24H",
             "location": "自動連携",
             "icon": "chat"
           },
           {
-            "name": "24時間常時稼働サブ",
-            "role": "常時稼働サーバーでの夜間・休日一次対応と監視",
+            "name": "顧客自動対応mini",
+            "role": "Mac mini 常時稼働による24時間自動受付・タスク記録",
             "mode": "24H",
-            "location": "24hサーバー",
+            "location": "Mac mini 24h",
             "icon": "server"
           }
         ]
@@ -293,23 +449,31 @@
       {
         "id": "ops",
         "code": "UNIT 04",
-        "name": "推進・基盤",
-        "fullName": "推進・基盤強化",
-        "summary": "横断プロジェクトの進行管理と、AIスキル・自動化基盤の継続的アップデート。",
-        "palette": { "from": "#F59E0B", "to": "#78350F" },
+        "name": "経営・推進・基盤強化",
+        "shortName": "経営・推進・基盤",
+        "summary": "全事業の横断データ分析、事業拡大の実務整理、AIスキル基盤の継続的アップデート。",
+        "accent": "#fbbf24",
+        "tint": "rgba(251, 191, 36, 0.14)",
         "agents": [
           {
-            "name": "事業推進部",
-            "role": "進捗統合・優先順位調整・意思決定サポート",
+            "name": "経営企画・データ分析チーム",
+            "role": "売上・SNS・営業・AIコストの横断分析と週次優先施策提案",
             "mode": "ACTIVE",
-            "location": "ローカル",
+            "location": "MacBook Pro",
+            "icon": "chart"
+          },
+          {
+            "name": "事業推進部",
+            "role": "事業拡大に必要な手続き・登録・調査の整理",
+            "mode": "ACTIVE",
+            "location": "MacBook Pro",
             "icon": "layers"
           },
           {
             "name": "skills導入マスター",
-            "role": "AIスキル整備・運用手順の標準化・生産性改善",
+            "role": "AIスキル整備・開発生産性の継続改善",
             "mode": "ACTIVE",
-            "location": "ローカル",
+            "location": "MacBook Pro",
             "icon": "spark"
           }
         ]
@@ -333,7 +497,8 @@
         "tag": "ヘルスケア",
         "group": "health",
         "us": false,
-        "art": { "from": "#0D9488", "to": "#064E3B", "accent": "#5EEAD4", "label": "STRETCH", "glyph": "timer" }
+        "icon": "./assets/icons/neck-stretch.png",
+        "glow": "rgba(20, 184, 166, 0.24)"
       },
       {
         "index": "02",
@@ -342,7 +507,8 @@
         "tag": "見守り・詐欺対策",
         "group": "life",
         "us": false,
-        "art": { "from": "#EA580C", "to": "#7C2D12", "accent": "#FDBA74", "label": "SHIELD", "glyph": "shield" }
+        "icon": "./assets/icons/oyamamori.png",
+        "glow": "rgba(249, 115, 22, 0.24)"
       },
       {
         "index": "03",
@@ -351,7 +517,8 @@
         "tag": "洗濯・天気",
         "group": "life",
         "us": false,
-        "art": { "from": "#0284C7", "to": "#0C4A6E", "accent": "#7DD3FC", "label": "HOSHIBI", "glyph": "sun" }
+        "icon": "./assets/icons/hoshibi.png",
+        "glow": "rgba(14, 165, 233, 0.24)"
       },
       {
         "index": "04",
@@ -360,7 +527,8 @@
         "tag": "休肝日・節酒",
         "group": "health",
         "us": true,
-        "art": { "from": "#D97706", "to": "#78350F", "accent": "#FDE68A", "label": "DRY DAY", "glyph": "shiba" }
+        "icon": "./assets/icons/dry-day-shiba.png",
+        "glow": "rgba(245, 158, 11, 0.24)"
       },
       {
         "index": "05",
@@ -369,7 +537,8 @@
         "tag": "目の休憩",
         "group": "health",
         "us": true,
-        "art": { "from": "#059669", "to": "#064E3B", "accent": "#6EE7B7", "label": "BLINK", "glyph": "eye" }
+        "icon": "./assets/icons/blink-nudge.png",
+        "glow": "rgba(16, 185, 129, 0.24)"
       },
       {
         "index": "06",
@@ -378,7 +547,8 @@
         "tag": "予定とメールの秘書",
         "group": "work",
         "us": false,
-        "art": { "from": "#4F46E5", "to": "#1E1B4B", "accent": "#A5B4FC", "label": "HISHO", "glyph": "calendar" }
+        "icon": "./assets/icons/hisho.png",
+        "glow": "rgba(99, 102, 241, 0.24)"
       },
       {
         "index": "07",
@@ -387,7 +557,8 @@
         "tag": "推し活まとめ動画",
         "group": "creative",
         "us": false,
-        "art": { "from": "#DB2777", "to": "#701A75", "accent": "#F9A8D4", "label": "GENMATO", "glyph": "film" }
+        "icon": "./assets/icons/genmato.png",
+        "glow": "rgba(236, 72, 153, 0.24)"
       },
       {
         "index": "08",
@@ -396,7 +567,8 @@
         "tag": "AI面接練習",
         "group": "work",
         "us": false,
-        "art": { "from": "#2563EB", "to": "#1E3A8A", "accent": "#93C5FD", "label": "NAITEI AI", "glyph": "mic" }
+        "icon": "./assets/icons/naitei-ai.png",
+        "glow": "rgba(59, 130, 246, 0.24)"
       },
       {
         "index": "09",
@@ -405,7 +577,8 @@
         "tag": "平成デジカメ",
         "group": "creative",
         "us": true,
-        "art": { "from": "#7C3AED", "to": "#3B0764", "accent": "#DDD6FE", "label": "2004 CAM", "glyph": "camera" }
+        "icon": "./assets/icons/heisei-cam.png",
+        "glow": "rgba(139, 92, 246, 0.24)"
       },
       {
         "index": "10",
@@ -414,7 +587,8 @@
         "tag": "フリマ送料判定",
         "group": "life",
         "us": false,
-        "art": { "from": "#0891B2", "to": "#164E63", "accent": "#67E8F9", "label": "SHIPPING", "glyph": "box" }
+        "icon": "./assets/icons/hassou-navi.png",
+        "glow": "rgba(6, 182, 212, 0.24)"
       },
       {
         "index": "11",
@@ -423,7 +597,8 @@
         "tag": "韓国旅行マップ",
         "group": "life",
         "us": false,
-        "art": { "from": "#E11D48", "to": "#881337", "accent": "#FDA4AF", "label": "DAMOWA", "glyph": "pin" }
+        "icon": "./assets/icons/damowa.png",
+        "glow": "rgba(244, 63, 94, 0.24)"
       },
       {
         "index": "12",
@@ -432,7 +607,8 @@
         "tag": "習慣化RPG",
         "group": "health",
         "us": true,
-        "art": { "from": "#16A34A", "to": "#14532D", "accent": "#86EFAC", "label": "LIFE RPG", "glyph": "sword" }
+        "icon": "./assets/icons/life-rpg.png",
+        "glow": "rgba(34, 197, 94, 0.24)"
       },
       {
         "index": "13",
@@ -441,7 +617,8 @@
         "tag": "コスメ管理・期限",
         "group": "life",
         "us": false,
-        "art": { "from": "#EC4899", "to": "#831843", "accent": "#FBCFE8", "label": "COSME", "glyph": "sparkle" }
+        "icon": "./assets/icons/cosme-note.png",
+        "glow": "rgba(236, 72, 153, 0.24)"
       },
       {
         "index": "14",
@@ -450,7 +627,8 @@
         "tag": "カップルアルバム",
         "group": "creative",
         "us": true,
-        "art": { "from": "#F43F5E", "to": "#4C0519", "accent": "#FECDD3", "label": "FUTARIE", "glyph": "heart" }
+        "icon": "./assets/icons/futarie.png",
+        "glow": "rgba(244, 63, 94, 0.24)"
       },
       {
         "index": "15",
@@ -459,7 +637,8 @@
         "tag": "サブスク管理",
         "group": "work",
         "us": true,
-        "art": { "from": "#CA8A04", "to": "#422006", "accent": "#FEF08A", "label": "SUBKING", "glyph": "crown" }
+        "icon": "./assets/icons/subking.png",
+        "glow": "rgba(234, 179, 8, 0.24)"
       },
       {
         "index": "16",
@@ -468,7 +647,8 @@
         "tag": "案件時給計算",
         "group": "work",
         "us": true,
-        "art": { "from": "#0D9488", "to": "#134E4A", "accent": "#99F6E4", "label": "TIMEPAY", "glyph": "clock" }
+        "icon": "./assets/icons/timepay.png",
+        "glow": "rgba(20, 184, 166, 0.24)"
       },
       {
         "index": "17",
@@ -477,7 +657,8 @@
         "tag": "AI自動整理メモ",
         "group": "work",
         "us": true,
-        "art": { "from": "#3B82F6", "to": "#172554", "accent": "#BFDBFE", "label": "MEMORU", "glyph": "note" }
+        "icon": "./assets/icons/memoru.png",
+        "glow": "rgba(59, 130, 246, 0.24)"
       }
     ]
   },
@@ -492,13 +673,13 @@
       },
       {
         "tag": "AI OPS",
-        "title": "1人＋12体のAIオペレーション実戦検証",
-        "detail": "ローカルMacと24時間常時稼働サーバーを組み合わせ、開発・グロース・営業・顧客対応の再現性と品質ガードレールを磨いています。"
+        "title": "1人＋15体のAIオペレーション実戦検証",
+        "detail": "MacBook Pro（M4 Pro）と Mac mini（M4 / 24時間常時稼働）を Tailscale メッシュで接続し、開発・監視QA・グロース・営業・経営分析を並列実行中。"
       },
       {
         "tag": "GROWTH",
         "title": "次期アプリ開発と自動マーケ基盤の拡張",
-        "detail": "ショート動画量産、SEO自動配信、ASO検証を連動させ、公開後の伸びまで仕組み化するパイプラインを強化しています。"
+        "detail": "ショート動画量産、SEO毎日自動配信、ASO検証を連動させ、公開後の伸びまで仕組み化するパイプラインを強化しています。"
       }
     ]
   },

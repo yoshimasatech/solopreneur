@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>じょん（UIHEON JEONG）| Solopreneur × AI 1-Person Company</title>
-  <meta name="description" content="じょん（UIHEON JEONG）のソロプレナー活動ハブ。1人＋12体の専門AIエージェント体制で、17本の公開iOSアプリ（US展開8本）、法人AI導入・開発、自動グロース基盤を並列稼働する1人AI会社スタジオ。">
-  <meta name="theme-color" content="#000000">
+  <meta name="description" content="じょん（UIHEON JEONG）のソロプレナー活動ハブ。1人＋15体の専門AIエージェント体制とTailscale 2拠点インフラで、17本の公開iOSアプリ（US展開8本）、法人AI導入・開発、自動グロース基盤を並列稼働する1人AI会社スタジオ。">
+  <meta name="theme-color" content="#050607">
   <link rel="canonical" href="https://yoshimasatech.github.io/solopreneur/">
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
 
@@ -13,7 +13,7 @@
   <meta property="og:locale" content="ja_JP">
   <meta property="og:site_name" content="じょん（UIHEON JEONG）| Solopreneur">
   <meta property="og:title" content="じょん（UIHEON JEONG）| Solopreneur × AI 1-Person Company">
-  <meta property="og:description" content="17 公開アプリ · US展開 8本 · 12体のAIチームで5事業を並列稼働中。1人AI会社の活動ハブ。">
+  <meta property="og:description" content="17 公開アプリ · US展開 8本 · 15体のAIチームとTailscale 2拠点インフラで5事業を並列稼働中。1人AI会社の活動ハブ。">
   <meta property="og:url" content="https://yoshimasatech.github.io/solopreneur/">
   <meta property="og:image" content="https://yoshimasatech.github.io/solopreneur/og.png">
   <meta property="og:image:width" content="1200">
@@ -21,12 +21,12 @@
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="じょん（UIHEON JEONG）| Solopreneur × AI 1-Person Company">
-  <meta name="twitter:description" content="17 公開アプリ · US展開 8本 · 12体のAIチームで5事業を並列稼働中。1人AI会社の活動ハブ。">
+  <meta name="twitter:description" content="17 公開アプリ · US展開 8本 · 15体のAIチームとTailscale 2拠点インフラで5事業を並列稼働中。1人AI会社の活動ハブ。">
   <meta name="twitter:image" content="https://yoshimasatech.github.io/solopreneur/og.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+JP:wght@500;700;900&family=Plus+Jakarta+Sans:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body id="top">
@@ -41,7 +41,8 @@
     <nav class="mobile-pills" aria-label="セクション移動">
       <a class="mobile-pill is-active" href="#top" data-nav-target="top">ホーム</a>
       <a class="mobile-pill" href="#pillars" data-nav-target="pillars">5本柱</a>
-      <a class="mobile-pill" href="#ai-team" data-nav-target="ai-team">AIチーム 12体</a>
+      <a class="mobile-pill" href="#infra" data-nav-target="infra">インフラ・地球儀</a>
+      <a class="mobile-pill" href="#ai-team" data-nav-target="ai-team">AIチーム 15体</a>
       <a class="mobile-pill" href="#apps" data-nav-target="apps">公開アプリ 17本</a>
       <a class="mobile-pill" href="#now" data-nav-target="now">Now</a>
     </nav>
@@ -63,31 +64,37 @@
           <ul class="sidebar-nav-list">
             <li>
               <a class="sidebar-nav-link is-active" href="#top" data-nav-target="top">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.5 3.247a1 1 0 0 0-1 0L4 7.577V20h4.5v-6a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v6H20V7.577l-7.5-4.33z"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6.5h-5V21H4a1 1 0 0 1-1-1v-9.5z"/></svg>
                 <span>ホーム</span>
               </a>
             </li>
             <li>
               <a class="sidebar-nav-link" href="#pillars" data-nav-target="pillars">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
                 <span>5本柱</span>
               </a>
             </li>
             <li>
+              <a class="sidebar-nav-link" href="#infra" data-nav-target="infra">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a13.5 13.5 0 0 1 0 18M12 3a13.5 13.5 0 0 0 0 18"/></svg>
+                <span>インフラ・地球儀</span>
+              </a>
+            </li>
+            <li>
               <a class="sidebar-nav-link" href="#ai-team" data-nav-target="ai-team">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M5.5 21a6.5 6.5 0 0 1 13 0"/><path d="M19 8v4M21 10h-4"/></svg>
-                <span>AIチーム 12体</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="3.5"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0"/><path d="M19 8v4M21 10h-4"/></svg>
+                <span>AIチーム 15体</span>
               </a>
             </li>
             <li>
               <a class="sidebar-nav-link" href="#apps" data-nav-target="apps">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.8"/><rect x="14" y="3" width="7" height="7" rx="1.8"/><rect x="3" y="14" width="7" height="7" rx="1.8"/><rect x="14" y="14" width="7" height="7" rx="1.8"/></svg>
                 <span>公開アプリ 17本</span>
               </a>
             </li>
             <li>
               <a class="sidebar-nav-link" href="#now" data-nav-target="now">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
                 <span>Now</span>
               </a>
             </li>
@@ -98,15 +105,15 @@
       <div class="sidebar-card sidebar-library-card">
         <div class="library-header">
           <span class="library-title-wrap">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M10 19V5M16 19l4-13"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M10 19V5M16 19l4-13"/></svg>
             <span>公開拠点</span>
           </span>
-          <span class="library-kicker">Your Library</span>
+          <span class="library-kicker">Hubs</span>
         </div>
 
         <div id="sidebar-library" class="library-list">
           <a class="library-item" href="https://komaranai.com/" target="_blank" rel="noopener noreferrer">
-            <span class="library-art" style="background: linear-gradient(135deg, #1DB954, #0d5c2b);">K</span>
+            <span class="library-art" style="color: #34d399; background: radial-gradient(circle at 30% 25%, rgba(29, 185, 84, 0.2), #13161b);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.8"/><rect x="14" y="3" width="7" height="7" rx="1.8"/><rect x="3" y="14" width="7" height="7" rx="1.8"/><rect x="14" y="14" width="7" height="7" rx="1.8"/></svg></span>
             <span class="library-meta">
               <span class="library-name">komaranai.com</span>
               <span class="library-sub">自社アプリ · 17 apps</span>
@@ -114,7 +121,7 @@
             <span class="library-arrow" aria-hidden="true">↗</span>
           </a>
           <a class="library-item" href="https://jeonglab.net/" target="_blank" rel="noopener noreferrer">
-            <span class="library-art" style="background: linear-gradient(135deg, #536DFE, #281D6B);">JL</span>
+            <span class="library-art" style="color: #818cf8; background: radial-gradient(circle at 30% 25%, rgba(99, 102, 241, 0.2), #13161b);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/></svg></span>
             <span class="library-meta">
               <span class="library-name">jeonglab.net</span>
               <span class="library-sub">法人AI・開発 · toB</span>
@@ -122,7 +129,7 @@
             <span class="library-arrow" aria-hidden="true">↗</span>
           </a>
           <a class="library-item" href="https://apps.apple.com/jp/developer/id1891974651" target="_blank" rel="noopener noreferrer">
-            <span class="library-art" style="background: linear-gradient(135deg, #0EA5E9, #0C4A6E);">17</span>
+            <span class="library-art" style="color: #22d3ee; background: radial-gradient(circle at 30% 25%, rgba(34, 211, 238, 0.2), #13161b);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="3"/><path d="M10 18h4"/></svg></span>
             <span class="library-meta">
               <span class="library-name">App Store</span>
               <span class="library-sub">公開アプリ 17本 · US 8</span>
@@ -130,7 +137,7 @@
             <span class="library-arrow" aria-hidden="true">↗</span>
           </a>
           <a class="library-item" href="https://github.com/yoshimasatech" target="_blank" rel="noopener noreferrer">
-            <span class="library-art" style="background: linear-gradient(135deg, #F59E0B, #78350F);">GH</span>
+            <span class="library-art" style="color: #fbbf24; background: radial-gradient(circle at 30% 25%, rgba(245, 158, 11, 0.2), #13161b);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg></span>
             <span class="library-meta">
               <span class="library-name">GitHub</span>
               <span class="library-sub">@yoshimasatech · OSS</span>
@@ -142,16 +149,16 @@
         <div class="library-status-box">
           <div class="status-line">
             <span class="live-dot" aria-hidden="true"></span>
-            <span>12 AI AGENTS ONLINE</span>
+            <span>15 AI AGENTS ONLINE</span>
           </div>
-          <p class="status-desc">Local Mac ＋ 常時稼働サーバーで5事業を並列運用中。</p>
+          <p class="status-desc">MacBook Pro ＋ Mac mini 24h を Tailscale で常時接続し5事業を並列稼働中。</p>
         </div>
       </div>
     </aside>
 
     <!-- Main Content Panel -->
     <main id="main" class="main-panel">
-      <!-- 1. Spotify Artist Header Hero -->
+      <!-- 1. Editorial Artist Header Hero -->
       <section class="artist-hero" aria-labelledby="hero-display-title">
         <div class="artist-hero-grid">
           <div>
@@ -168,19 +175,19 @@
               <span id="hero-latin-tag" class="hero-latin-tag">UIHEON JEONG</span>
             </div>
 
-            <p id="hero-subline" class="hero-subline">17 公開アプリ · US展開 8本 · 12体のAIチームで5事業を並列稼働中</p>
-            <p id="hero-bio" class="hero-bio">自社iOSアプリ「こまらない」、法人AI導入・開発「じょん総合研究所」、自動グロース基盤を1人＋12体の専門AIエージェントで同時並行運営する1人AI会社スタジオ。</p>
+            <p id="hero-subline" class="hero-subline">17 公開アプリ · US展開 8本 · 15体のAIチームで5事業を並列稼働中</p>
+            <p id="hero-bio" class="hero-bio">自社iOSアプリ「こまらない」、法人AI導入・開発「じょん総合研究所」、自動グロース基盤を1人＋15体の専門AIエージェントで同時並行運営する1人AI会社スタジオ。</p>
           </div>
 
           <div class="hero-studio-badge" aria-hidden="true">
             <span class="hero-studio-kicker">1-PERSON AI</span>
-            <span class="hero-studio-num">1 + 12</span>
+            <span class="hero-studio-num">1 + 15</span>
             <span class="hero-studio-cap">5事業 並列稼働</span>
           </div>
         </div>
       </section>
 
-      <!-- 2. Spotify Action Row -->
+      <!-- 2. Action Row -->
       <div class="action-row">
         <button id="hero-play-btn" class="hero-play-btn" type="button" aria-label="ハイライトツアーを再生">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.6-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"/></svg>
@@ -199,7 +206,7 @@
         </span>
       </div>
 
-      <!-- 3. Popular / 活動の5本柱（Spotify Tracklist） -->
+      <!-- 3. Popular / 活動の5本柱（Interactive Tracklist） -->
       <section id="pillars" class="content-section" aria-labelledby="pillars-title">
         <div class="section-head">
           <div>
@@ -215,7 +222,7 @@
               <span class="track-num">1</span>
               <span class="track-active-eq eq-bars" aria-hidden="true"><span></span><span></span><span></span></span>
             </div>
-            <div class="track-art" style="background: linear-gradient(135deg, #1DB954, #0A4D24);">01</div>
+            <div class="track-art" style="color: #34d399; background: radial-gradient(circle at 30% 25%, rgba(29, 185, 84, 0.2), #13161b);">01</div>
             <div class="track-main">
               <div class="track-title-line"><h3 class="track-title">自社 iOS アプリブランド「こまらない」</h3><span class="track-cat-pill">toC Apps</span></div>
               <p class="track-desc">暮らしや仕事の小さな困りごとを「1アプリ1機能」で軽やかに解決。App Storeで17本公開中（うち8本はUSストア展開）。</p>
@@ -225,55 +232,176 @@
           </div>
           <div class="track-row" role="listitem" tabindex="0">
             <div class="track-index-cell"><span class="track-num">2</span></div>
-            <div class="track-art" style="background: linear-gradient(135deg, #10B981, #064E3B);">02</div>
+            <div class="track-art" style="color: #22d3ee; background: radial-gradient(circle at 30% 25%, rgba(34, 211, 238, 0.2), #13161b);">02</div>
             <div class="track-main">
-              <div class="track-title-line"><h3 class="track-title">AI 自律組織の実験・運用（1人＋12体）</h3><span class="track-cat-pill">AI Organization</span></div>
-              <p class="track-desc">ローカルMac＋常時稼働サーバーの2拠点構成で、開発・マーケ・営業・顧客対応・Web更新を4ユニット12体で分業・半自動化。</p>
+              <div class="track-title-line"><h3 class="track-title">AI 自律組織の実験・運用（1人＋15体）</h3><span class="track-cat-pill">AI Organization</span></div>
+              <p class="track-desc">MacBook ProとMac miniをTailscaleで常時接続し、開発・監視・マーケ・営業・経営企画までを4ユニット15体で分業・半自動化。</p>
             </div>
-            <span class="track-metric">12 AI agents</span>
+            <span class="track-metric">15 AI agents</span>
             <a class="track-ext-link" href="#ai-team" aria-label="AIチーム体制を見る">↓</a>
-          </div>
-          <div class="track-row" role="listitem" tabindex="0">
-            <div class="track-index-cell"><span class="track-num">3</span></div>
-            <div class="track-art" style="background: linear-gradient(135deg, #6366F1, #1E1B4B);">03</div>
-            <div class="track-main">
-              <div class="track-title-line"><h3 class="track-title">法人向け AI 導入・開発「じょん総合研究所」</h3><span class="track-cat-pill">toB Studio</span></div>
-              <p class="track-desc">生成AI組み込み開発、Web・モバイルアプリ開発、DX・業務自動化を支援。現場で即戦力となる仕組みを設計・実装。</p>
-            </div>
-            <span class="track-metric">toB AI &amp; DX</span>
-            <a class="track-ext-link" href="https://jeonglab.net/" target="_blank" rel="noopener noreferrer" aria-label="jeonglab.net を開く">↗</a>
-          </div>
-          <div class="track-row" role="listitem" tabindex="0">
-            <div class="track-index-cell"><span class="track-num">4</span></div>
-            <div class="track-art" style="background: linear-gradient(135deg, #EC4899, #500724);">04</div>
-            <div class="track-main">
-              <div class="track-title-line"><h3 class="track-title">SNS・SEO・動画の自動グロース運用</h3><span class="track-cat-pill">Growth Automation</span></div>
-              <p class="track-desc">TikTok / Instagram の予約・量産パイプライン、SEO記事の毎日自動配信、データ活用型の動画自動制作を運用。</p>
-            </div>
-            <span class="track-metric">24h auto</span>
-            <a class="track-ext-link" href="#now" aria-label="Nowセクションを見る">↓</a>
-          </div>
-          <div class="track-row" role="listitem" tabindex="0">
-            <div class="track-index-cell"><span class="track-num">5</span></div>
-            <div class="track-art" style="background: linear-gradient(135deg, #F59E0B, #451A03);">05</div>
-            <div class="track-main">
-              <div class="track-title-line"><h3 class="track-title">研究・教育・OSS / 実験プロダクト</h3><span class="track-cat-pill">R&amp;D / OSS</span></div>
-              <p class="track-desc">東京大学 松尾・岩澤研究室関連（インターン・AIエンジニアリング講座）、日本語AI Skills基盤、SwiftUI OSS（notelet）を展開。</p>
-            </div>
-            <span class="track-metric">東大松尾研・OSS</span>
-            <a class="track-ext-link" href="https://github.com/yoshimasatech" target="_blank" rel="noopener noreferrer" aria-label="GitHub を開く">↗</a>
           </div>
         </div>
       </section>
 
-      <!-- 4. 1人＋12体のAIチーム（Credits & Artist Cards） -->
+      <!-- 4. SHOWSTOPPER: Interactive 3D Globe + Tailscale Infrastructure Network -->
+      <section id="infra" class="content-section infra-section" aria-labelledby="infra-title">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">LIVE INFRASTRUCTURE · GLOBAL MESH</p>
+            <h2 id="infra-title" class="section-title">インフラ・地球儀</h2>
+          </div>
+          <p class="section-hint">地球儀をドラッグ回転 · Tailscale ノードをクリックして実機スペックを表示</p>
+        </div>
+
+        <div class="infra-cockpit">
+          <!-- Interactive 3D Dot-Matrix Globe -->
+          <div class="globe-stage">
+            <div class="globe-hud-top">
+              <span class="globe-hud-badge">
+                <span class="live-dot" aria-hidden="true"></span>
+                <span>LIVE GLOBAL MESH · TOKYO ↔ US EDGE</span>
+              </span>
+              <span id="globe-focus-label" class="globe-coord-pill">TOKYO · 35.68°N 139.69°E</span>
+            </div>
+
+            <div class="globe-canvas-wrap">
+              <canvas id="infra-globe" class="globe-canvas" role="img" aria-label="東京ローカルメッシュからUS App Store・グローバル配信エッジへ接続する3D回転ドットマトリクス地球儀"></canvas>
+            </div>
+
+            <div class="globe-hud-bottom">
+              <div class="globe-legend">
+                <span class="globe-legend-item"><span class="live-dot" aria-hidden="true"></span>Tokyo Mesh Hub</span>
+                <span class="globe-legend-item"><span class="live-dot is-cyan" aria-hidden="true"></span>US App Store / Edge</span>
+              </div>
+              <span class="globe-hint">DRAG TO ROTATE</span>
+            </div>
+          </div>
+
+          <!-- Tailscale Mesh Topology + Hardware Spec Inspector -->
+          <div class="infra-right-col">
+            <div class="topology-card">
+              <div class="topology-head">
+                <span class="topology-title">
+                  <span class="live-dot is-cyan" aria-hidden="true"></span>
+                  <span>TAILSCALE MESH TOPOLOGY</span>
+                </span>
+                <span class="topology-sub">CLICK NODE TO INSPECT</span>
+              </div>
+
+              <div id="infra-topology" class="topology-graph" role="group" aria-label="インフラノード一覧">
+                <svg id="topology-lines" class="topology-lines-svg" aria-hidden="true"></svg>
+                <button type="button" class="topo-node is-selected" data-node-id="macbook-pro">
+                  <span class="topo-node-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>
+                  </span>
+                  <span class="topo-node-body">
+                    <span class="topo-node-top"><span class="topo-node-name">MacBook Pro</span><span class="live-dot" aria-hidden="true"></span></span>
+                    <span class="topo-node-meta">Apple M4 Pro · 24 GB</span>
+                  </span>
+                </button>
+                <button type="button" class="topo-node" data-node-id="mac-mini">
+                  <span class="topo-node-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2.5"/><circle cx="17" cy="12" r="1" fill="currentColor"/></svg>
+                  </span>
+                  <span class="topo-node-body">
+                    <span class="topo-node-top"><span class="topo-node-name">Mac mini</span><span class="live-dot is-cyan" aria-hidden="true"></span></span>
+                    <span class="topo-node-meta">Apple M4 · 16 GB · 24H</span>
+                  </span>
+                </button>
+                <button type="button" class="topo-node is-center" data-node-id="tailscale-mesh">
+                  <span class="topo-node-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 7l3 3M17 7l-3 3M7 17l3-3M17 17l-3-3"/></svg>
+                  </span>
+                  <span class="topo-node-body">
+                    <span class="topo-node-top"><span class="topo-node-name">Tailscale Mesh VPN</span><span class="live-dot is-cyan" aria-hidden="true"></span></span>
+                    <span class="topo-node-meta">WireGuard P2P 暗号化メッシュ</span>
+                  </span>
+                </button>
+                <button type="button" class="topo-node" data-node-id="cloud-edge">
+                  <span class="topo-node-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a13.5 13.5 0 0 1 0 18"/></svg>
+                  </span>
+                  <span class="topo-node-body">
+                    <span class="topo-node-top"><span class="topo-node-name">Cloud &amp; Store Edge</span><span class="live-dot is-cyan" aria-hidden="true"></span></span>
+                    <span class="topo-node-meta">App Store · Vercel · Pages</span>
+                  </span>
+                </button>
+                <button type="button" class="topo-node is-planned" data-node-id="mac-studio">
+                  <span class="topo-node-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>
+                  </span>
+                  <span class="topo-node-body">
+                    <span class="topo-node-top"><span class="topo-node-name">Mac Studio</span><span class="live-dot is-planned" aria-hidden="true"></span></span>
+                    <span class="topo-node-meta">増築検討中 · Planned</span>
+                  </span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Hardware Spec Inspector Panel -->
+            <article id="infra-inspector" class="inspector-card" aria-live="polite">
+              <div class="inspector-head">
+                <div>
+                  <span class="inspector-kicker">HARDWARE SPEC INSPECTOR · TOKYO</span>
+                  <h3 class="inspector-title">MacBook Pro</h3>
+                  <p class="inspector-subtitle">司令塔・メイン開発</p>
+                </div>
+                <span class="inspector-status-pill">
+                  <span class="live-dot" aria-hidden="true"></span>
+                  <span>ONLINE</span>
+                </span>
+              </div>
+
+              <div class="spec-grid">
+                <div class="spec-cell">
+                  <span class="spec-label">MODEL</span>
+                  <span class="spec-value">MacBook Pro</span>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-label">CHIP</span>
+                  <span class="spec-value">Apple M4 Pro</span>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-label">CORES</span>
+                  <span class="spec-value">12コア CPU（8P + 4E）</span>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-label">MEMORY</span>
+                  <span class="spec-value">24 GB ユニファイドメモリ</span>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-label">NETWORK</span>
+                  <span class="spec-value">Tailscale WireGuard Mesh</span>
+                </div>
+                <div class="spec-cell">
+                  <span class="spec-label">OS / RUNTIME</span>
+                  <span class="spec-value">macOS</span>
+                </div>
+              </div>
+
+              <p class="inspector-summary">オーナー司令塔兼メイン開発マシン。SwiftUI / Web 開発から Orca 並列AIワーカー実行までを担う高機動コア。</p>
+
+              <div class="inspector-roles-wrap">
+                <span class="inspector-roles-title">ACTIVE ROLES</span>
+                <ul class="inspector-roles-list">
+                  <li>オーナー意思決定・最終承認・審美眼レビュー</li>
+                  <li>自社 iOS アプリ（17本）&amp; 法人向け Web/SaaS 開発</li>
+                  <li>Orca ホストによる並列AIエージェントオーケストレーション</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. 1人＋15体のAIチーム -->
       <section id="ai-team" class="content-section" aria-labelledby="ai-team-title">
         <div class="section-head">
           <div>
             <p class="section-kicker">CREDITS · 1-PERSON AI ORGANIZATION</p>
-            <h2 id="ai-team-title" class="section-title">1人＋12体のAIチーム</h2>
+            <h2 id="ai-team-title" class="section-title">1人＋15体のAIチーム</h2>
           </div>
-          <p class="section-hint">4ユニット · 12専門AIエージェントが並列稼働</p>
+          <p class="section-hint">4ユニット · 15専門AIエージェントが並列稼働</p>
         </div>
 
         <div class="org-arch-card">
@@ -288,7 +416,7 @@
             </div>
             <div id="owner-cadence" class="infra-pill">
               <span class="live-dot" aria-hidden="true"></span>
-              <span>Local Mac ＋ Always-On Server</span>
+              <span>MacBook Pro ＋ Mac mini 24h · Tailscale Mesh</span>
             </div>
           </div>
 
@@ -296,46 +424,38 @@
             <div class="flow-step">
               <span class="flow-step-num">STEP 01</span>
               <h4 class="flow-step-title">方針・起票</h4>
-              <p class="flow-step-detail">課題・狙い・品質基準を定義し、担当ユニットへ並列ディスパッチ。</p>
+              <p class="flow-step-detail">課題・狙い・品質基準を定義し、4ユニットの専門AIへ並列ディスパッチ。</p>
             </div>
             <div class="flow-step">
               <span class="flow-step-num">STEP 02</span>
-              <h4 class="flow-step-title">12体で並列実行</h4>
-              <p class="flow-step-detail">開発・ASO・ショート動画・提案資料・24h顧客一次対応を専門分担。</p>
+              <h4 class="flow-step-title">15体で並列実行</h4>
+              <p class="flow-step-detail">iOS・B2B開発・監視QA・ASO・動画・営業・経営分析・24h一次対応を専門分担。</p>
             </div>
             <div class="flow-step">
               <span class="flow-step-num">STEP 03</span>
               <h4 class="flow-step-title">検証・最終承認</h4>
-              <p class="flow-step-detail">成果物とログをオーナーが審美眼でレビューし、リリースを判断。</p>
+              <p class="flow-step-detail">成果物とログをオーナーが審美眼でレビューし、本番リリースを判断。</p>
             </div>
           </div>
         </div>
 
         <div id="unit-filters" class="filter-bar" role="group" aria-label="AIユニット絞り込み">
-          <button type="button" class="filter-pill is-active" data-unit="all"><span>すべて</span><span class="filter-count">12</span></button>
-          <button type="button" class="filter-pill" data-unit="product"><span>プロダクト開発</span><span class="filter-count">2</span></button>
+          <button type="button" class="filter-pill is-active" data-unit="all"><span>すべて</span><span class="filter-count">15</span></button>
+          <button type="button" class="filter-pill" data-unit="product"><span>開発・運用基盤</span><span class="filter-count">4</span></button>
           <button type="button" class="filter-pill" data-unit="growth"><span>グロース・マーケ</span><span class="filter-count">4</span></button>
           <button type="button" class="filter-pill" data-unit="b2b"><span>B2B・顧客対応</span><span class="filter-count">4</span></button>
-          <button type="button" class="filter-pill" data-unit="ops"><span>推進・基盤</span><span class="filter-count">2</span></button>
+          <button type="button" class="filter-pill" data-unit="ops"><span>経営・推進・基盤</span><span class="filter-count">3</span></button>
         </div>
 
         <div id="agents-grid" class="agents-grid">
-          <article class="agent-card"><div class="agent-card-top"><div class="agent-avatar" style="background: linear-gradient(135deg, #1DB954, #064E3B);">iOS</div><span class="agent-status"><span class="live-dot"></span>ACTIVE</span></div><div><h3 class="agent-name">iOS開発エンジニア</h3><p class="agent-unit-label">プロダクト開発 · ローカル</p></div><p class="agent-role">SwiftUI実装・機能拡張・リリース検証</p></article>
-          <article class="agent-card"><div class="agent-card-top"><div class="agent-avatar" style="background: linear-gradient(135deg, #1DB954, #064E3B);">WEB</div><span class="agent-status"><span class="live-dot"></span>ACTIVE</span></div><div><h3 class="agent-name">ITコーポレート</h3><p class="agent-unit-label">プロダクト開発 · ローカル</p></div><p class="agent-role">公開サイト更新・構成整理・技術提案</p></article>
-          <article class="agent-card"><div class="agent-card-top"><div class="agent-avatar" style="background: linear-gradient(135deg, #F43F5E, #881337);">MKT</div><span class="agent-status"><span class="live-dot"></span>ACTIVE</span></div><div><h3 class="agent-name">アプリマーケ責任者</h3><p class="agent-unit-label">グロース・マーケ · ローカル</p></div><p class="agent-role">グロース戦略・KPI整理・施策ディレクション</p></article>
-          <article class="agent-card"><div class="agent-card-top"><div class="agent-avatar" style="background: linear-gradient(135deg, #F43F5E, #881337);">ASO</div><span class="agent-status"><span class="live-dot"></span>ACTIVE</span></div><div><h3 class="agent-name">ASO・広告係</h3><p class="agent-unit-label">グロース・マーケ · ローカル</p></div><p class="agent-role">ストア最適化・キーワード検証・広告運用設計</p></article>
-          <article class="agent-card"><div class="agent-card-top"><div class="agent-avatar" style="background: linear-gradient(135deg, #F43F5E, #881337);">TT</div><span class="agent-status is-24h"><span class="live-dot"></span>24H</span></div><div><h3 class="agent-name">TikTok運用</h3><p class="agent-unit-label">グロース・マーケ · 自動連携</p></div><p class="agent-role">ショート動画企画・投稿パイプライン運用</p></article>
-          <article class="agent-card"><div class="agent-card-top"><div class="agent-avatar" style="background: linear-gradient(135deg, #F43F5E, #881337);">RES</div><span class="agent-status"><span class="live-dot"></span>ACTIVE</span></div><div><h3 class="agent-name">市場調査チーム</h3><p class="agent-unit-label">グロース・マーケ · ローカル</p></div><p class="agent-role">カテゴリ分析・競合調査・次期アプリ企画検証</p></article>
-          <article class="agent-card"><div class="agent-card-top"><div class="agent-avatar" style="background: linear-gradient(135deg, #6366F1, #312E81);">B2B</div><span class="agent-status"><span class="live-dot"></span>ACTIVE</span></div><div><h3 class="agent-name">営業責任者</h3><p class="agent-unit-label">B2B・顧客対応 · ローカル</p></div><p class="agent-role">法人ヒアリング整理・要件定義・提案設計</p></article>
-          <article class="agent-card"><div class="agent-card-top"><div class="agent-avatar" style="background: linear-gradient(135deg, #6366F1, #312E81);">DOC</div><span class="agent-status"><span class="live-dot"></span>ACTIVE</span></div><div><h3 class="agent-name">資料作成チーム</h3><p class="agent-unit-label">B2B・顧客対応 · ローカル</p></div><p class="agent-role">提案書・構成案・導入ドキュメント制作</p></article>
-          <article class="agent-card"><div class="agent-card-top"><div class="agent-avatar" style="background: linear-gradient(135deg, #6366F1, #312E81);">CS</div><span class="agent-status is-24h"><span class="live-dot"></span>24H</span></div><div><h3 class="agent-name">顧客自動対応</h3><p class="agent-unit-label">B2B・顧客対応 · 自動連携</p></div><p class="agent-role">問い合わせ分類・一次回答ドラフト・連携処理</p></article>
-          <article class="agent-card"><div class="agent-card-top"><div class="agent-avatar" style="background: linear-gradient(135deg, #6366F1, #312E81);">24H</div><span class="agent-status is-24h"><span class="live-dot"></span>24H</span></div><div><h3 class="agent-name">24時間常時稼働サブ</h3><p class="agent-unit-label">B2B・顧客対応 · 24hサーバー</p></div><p class="agent-role">常時稼働サーバーでの夜間・休日一次対応と監視</p></article>
-          <article class="agent-card"><div class="agent-card-top"><div class="agent-avatar" style="background: linear-gradient(135deg, #F59E0B, #78350F);">OPS</div><span class="agent-status"><span class="live-dot"></span>ACTIVE</span></div><div><h3 class="agent-name">事業推進部</h3><p class="agent-unit-label">推進・基盤 · ローカル</p></div><p class="agent-role">進捗統合・優先順位調整・意思決定サポート</p></article>
-          <article class="agent-card"><div class="agent-card-top"><div class="agent-avatar" style="background: linear-gradient(135deg, #F59E0B, #78350F);">SKL</div><span class="agent-status"><span class="live-dot"></span>ACTIVE</span></div><div><h3 class="agent-name">skills導入マスター</h3><p class="agent-unit-label">推進・基盤 · ローカル</p></div><p class="agent-role">AIスキル整備・運用手順の標準化・生産性改善</p></article>
+          <article class="agent-card"><div class="agent-card-top"><div class="agent-avatar" style="color:#34d399;">iOS</div><span class="agent-status"><span class="live-dot"></span>ACTIVE</span></div><div><h3 class="agent-name">iOS開発エンジニア</h3><p class="agent-unit-label">開発・運用基盤 · MacBook Pro</p></div><p class="agent-role">自社iOSアプリの設計・実装・App Store審査提出</p></article>
+          <article class="agent-card"><div class="agent-card-top"><div class="agent-avatar" style="color:#34d399;">B2B</div><span class="agent-status"><span class="live-dot"></span>ACTIVE</span></div><div><h3 class="agent-name">B2B開発デリバリーチーム</h3><p class="agent-unit-label">開発・運用基盤 · MacBook Pro</p></div><p class="agent-role">法人向けWeb・LINE連携・業務自動化・SaaSの実装と保守</p></article>
+          <article class="agent-card"><div class="agent-card-top"><div class="agent-avatar" style="color:#34d399;">WEB</div><span class="agent-status"><span class="live-dot"></span>ACTIVE</span></div><div><h3 class="agent-name">ITコーポレートチーム</h3><p class="agent-unit-label">開発・運用基盤 · MacBook Pro</p></div><p class="agent-role">komaranai.com・solopreneur等のサイト更新と改善提案</p></article>
+          <article class="agent-card"><div class="agent-card-top"><div class="agent-avatar" style="color:#34d399;">QA</div><span class="agent-status is-24h"><span class="live-dot"></span>24H</span></div><div><h3 class="agent-name">運用監視・QAチーム</h3><p class="agent-unit-label">開発・運用基盤 · 自動連携</p></div><p class="agent-role">本番サイト・Mac mini同期・ディスク容量・CIの健全性監視</p></article>
         </div>
       </section>
 
-      <!-- 5. Discography / 公開中の iOS アプリ 17本（Album Shelf） -->
+      <!-- 6. Discography / 公開中の iOS アプリ 17本（Real Official Icons） -->
       <section id="apps" class="content-section" aria-labelledby="apps-title">
         <div class="section-head">
           <div>
@@ -356,29 +476,16 @@
         </div>
 
         <div id="apps-grid" class="apps-grid">
-          <a class="album-card" href="https://apps.apple.com/jp/app/id6847225649" target="_blank" rel="noopener noreferrer"><div class="album-cover" style="background: linear-gradient(145deg, #0D9488, #064E3B);"><div class="album-cover-top"><span class="album-index">#01</span></div><span class="album-cover-label">STRETCH</span><span class="cover-action-btn" aria-hidden="true">↗</span></div><div class="album-info"><h3 class="album-title">首ストレッチタイマー</h3><div class="album-meta-row"><span class="album-tag">ヘルスケア</span></div></div></a>
-          <a class="album-card" href="https://apps.apple.com/jp/app/id6843090350" target="_blank" rel="noopener noreferrer"><div class="album-cover" style="background: linear-gradient(145deg, #EA580C, #7C2D12);"><div class="album-cover-top"><span class="album-index">#02</span></div><span class="album-cover-label">SHIELD</span><span class="cover-action-btn" aria-hidden="true">↗</span></div><div class="album-info"><h3 class="album-title">おやまもり</h3><div class="album-meta-row"><span class="album-tag">見守り・詐欺対策</span></div></div></a>
-          <a class="album-card" href="https://apps.apple.com/jp/app/id6847185131" target="_blank" rel="noopener noreferrer"><div class="album-cover" style="background: linear-gradient(145deg, #0284C7, #0C4A6E);"><div class="album-cover-top"><span class="album-index">#03</span></div><span class="album-cover-label">HOSHIBI</span><span class="cover-action-btn" aria-hidden="true">↗</span></div><div class="album-info"><h3 class="album-title">ほしび - 外干しスコア</h3><div class="album-meta-row"><span class="album-tag">洗濯・天気</span></div></div></a>
-          <a class="album-card" href="https://apps.apple.com/jp/app/id6847158229" target="_blank" rel="noopener noreferrer"><div class="album-cover" style="background: linear-gradient(145deg, #D97706, #78350F);"><div class="album-cover-top"><span class="album-index">#04</span><span class="album-us-pill">US</span></div><span class="album-cover-label">DRY DAY</span><span class="cover-action-btn" aria-hidden="true">↗</span></div><div class="album-info"><h3 class="album-title">休肝しば / Dry Day Shiba</h3><div class="album-meta-row"><span class="album-tag">休肝日・節酒</span><span class="album-us-inline">US展開</span></div></div></a>
-          <a class="album-card" href="https://apps.apple.com/jp/app/id6846467799" target="_blank" rel="noopener noreferrer"><div class="album-cover" style="background: linear-gradient(145deg, #059669, #064E3B);"><div class="album-cover-top"><span class="album-index">#05</span><span class="album-us-pill">US</span></div><span class="album-cover-label">BLINK</span><span class="cover-action-btn" aria-hidden="true">↗</span></div><div class="album-info"><h3 class="album-title">まばたきタイマー / Blink Nudge</h3><div class="album-meta-row"><span class="album-tag">目の休憩</span><span class="album-us-inline">US展開</span></div></div></a>
-          <a class="album-card" href="https://apps.apple.com/jp/app/id6845829089" target="_blank" rel="noopener noreferrer"><div class="album-cover" style="background: linear-gradient(145deg, #4F46E5, #1E1B4B);"><div class="album-cover-top"><span class="album-index">#06</span></div><span class="album-cover-label">HISHO</span><span class="cover-action-btn" aria-hidden="true">↗</span></div><div class="album-info"><h3 class="album-title">Hisho</h3><div class="album-meta-row"><span class="album-tag">予定とメールの秘書</span></div></div></a>
-          <a class="album-card" href="https://apps.apple.com/jp/app/id6845969977" target="_blank" rel="noopener noreferrer"><div class="album-cover" style="background: linear-gradient(145deg, #DB2777, #701A75);"><div class="album-cover-top"><span class="album-index">#07</span></div><span class="album-cover-label">GENMATO</span><span class="cover-action-btn" aria-hidden="true">↗</span></div><div class="album-info"><h3 class="album-title">げんまと</h3><div class="album-meta-row"><span class="album-tag">推し活まとめ動画</span></div></div></a>
-          <a class="album-card" href="https://apps.apple.com/jp/app/id6843186851" target="_blank" rel="noopener noreferrer"><div class="album-cover" style="background: linear-gradient(145deg, #2563EB, #1E3A8A);"><div class="album-cover-top"><span class="album-index">#08</span></div><span class="album-cover-label">NAITEI AI</span><span class="cover-action-btn" aria-hidden="true">↗</span></div><div class="album-info"><h3 class="album-title">内定AI</h3><div class="album-meta-row"><span class="album-tag">AI面接練習</span></div></div></a>
-          <a class="album-card" href="https://apps.apple.com/jp/app/id6840359491" target="_blank" rel="noopener noreferrer"><div class="album-cover" style="background: linear-gradient(145deg, #7C3AED, #3B0764);"><div class="album-cover-top"><span class="album-index">#09</span><span class="album-us-pill">US</span></div><span class="album-cover-label">2004 CAM</span><span class="cover-action-btn" aria-hidden="true">↗</span></div><div class="album-info"><h3 class="album-title">Heisei Cam</h3><div class="album-meta-row"><span class="album-tag">平成デジカメ</span><span class="album-us-inline">US展開</span></div></div></a>
-          <a class="album-card" href="https://apps.apple.com/jp/app/id6832278208" target="_blank" rel="noopener noreferrer"><div class="album-cover" style="background: linear-gradient(145deg, #0891B2, #164E63);"><div class="album-cover-top"><span class="album-index">#10</span></div><span class="album-cover-label">SHIPPING</span><span class="cover-action-btn" aria-hidden="true">↗</span></div><div class="album-info"><h3 class="album-title">はっそうナビ</h3><div class="album-meta-row"><span class="album-tag">フリマ送料判定</span></div></div></a>
-          <a class="album-card" href="https://apps.apple.com/jp/app/id6836455855" target="_blank" rel="noopener noreferrer"><div class="album-cover" style="background: linear-gradient(145deg, #E11D48, #881337);"><div class="album-cover-top"><span class="album-index">#11</span></div><span class="album-cover-label">DAMOWA</span><span class="cover-action-btn" aria-hidden="true">↗</span></div><div class="album-info"><h3 class="album-title">ダモア 다모와</h3><div class="album-meta-row"><span class="album-tag">韓国旅行マップ</span></div></div></a>
-          <a class="album-card" href="https://apps.apple.com/jp/app/id6829429954" target="_blank" rel="noopener noreferrer"><div class="album-cover" style="background: linear-gradient(145deg, #16A34A, #14532D);"><div class="album-cover-top"><span class="album-index">#12</span><span class="album-us-pill">US</span></div><span class="album-cover-label">LIFE RPG</span><span class="cover-action-btn" aria-hidden="true">↗</span></div><div class="album-info"><h3 class="album-title">人生RPG / Life RPG</h3><div class="album-meta-row"><span class="album-tag">習慣化RPG</span><span class="album-us-inline">US展開</span></div></div></a>
-          <a class="album-card" href="https://apps.apple.com/jp/app/id6833047646" target="_blank" rel="noopener noreferrer"><div class="album-cover" style="background: linear-gradient(145deg, #EC4899, #831843);"><div class="album-cover-top"><span class="album-index">#13</span></div><span class="album-cover-label">COSME</span><span class="cover-action-btn" aria-hidden="true">↗</span></div><div class="album-info"><h3 class="album-title">cosme note</h3><div class="album-meta-row"><span class="album-tag">コスメ管理・期限</span></div></div></a>
-          <a class="album-card" href="https://apps.apple.com/jp/app/id6816020900" target="_blank" rel="noopener noreferrer"><div class="album-cover" style="background: linear-gradient(145deg, #F43F5E, #4C0519);"><div class="album-cover-top"><span class="album-index">#14</span><span class="album-us-pill">US</span></div><span class="album-cover-label">FUTARIE</span><span class="cover-action-btn" aria-hidden="true">↗</span></div><div class="album-info"><h3 class="album-title">FUTARIE</h3><div class="album-meta-row"><span class="album-tag">カップルアルバム</span><span class="album-us-inline">US展開</span></div></div></a>
-          <a class="album-card" href="https://apps.apple.com/jp/app/id6767991849" target="_blank" rel="noopener noreferrer"><div class="album-cover" style="background: linear-gradient(145deg, #CA8A04, #422006);"><div class="album-cover-top"><span class="album-index">#15</span><span class="album-us-pill">US</span></div><span class="album-cover-label">SUBKING</span><span class="cover-action-btn" aria-hidden="true">↗</span></div><div class="album-info"><h3 class="album-title">SUBKING</h3><div class="album-meta-row"><span class="album-tag">サブスク管理</span><span class="album-us-inline">US展開</span></div></div></a>
-          <a class="album-card" href="https://apps.apple.com/jp/app/id6762851507" target="_blank" rel="noopener noreferrer"><div class="album-cover" style="background: linear-gradient(145deg, #0D9488, #134E4A);"><div class="album-cover-top"><span class="album-index">#16</span><span class="album-us-pill">US</span></div><span class="album-cover-label">TIMEPAY</span><span class="cover-action-btn" aria-hidden="true">↗</span></div><div class="album-info"><h3 class="album-title">TimePay</h3><div class="album-meta-row"><span class="album-tag">案件時給計算</span><span class="album-us-inline">US展開</span></div></div></a>
-          <a class="album-card" href="https://apps.apple.com/jp/app/id6761895491" target="_blank" rel="noopener noreferrer"><div class="album-cover" style="background: linear-gradient(145deg, #3B82F6, #172554);"><div class="album-cover-top"><span class="album-index">#17</span><span class="album-us-pill">US</span></div><span class="album-cover-label">MEMORU</span><span class="cover-action-btn" aria-hidden="true">↗</span></div><div class="album-info"><h3 class="album-title">Memoru</h3><div class="album-meta-row"><span class="album-tag">AI自動整理メモ</span><span class="album-us-inline">US展開</span></div></div></a>
+          <a class="album-card" href="https://apps.apple.com/jp/app/id6847225649" target="_blank" rel="noopener noreferrer"><div class="album-cover"><div class="album-cover-top"><span class="album-index">#01</span></div><div class="album-icon-stage"><img class="app-icon-img" src="./assets/icons/neck-stretch.png" alt="首ストレッチタイマー アプリアイコン" width="128" height="128" decoding="async"></div><span class="cover-action-btn" aria-hidden="true">↗</span></div><div class="album-info"><h3 class="album-title">首ストレッチタイマー</h3><div class="album-meta-row"><span class="album-tag">ヘルスケア</span></div></div></a>
+          <a class="album-card" href="https://apps.apple.com/jp/app/id6843090350" target="_blank" rel="noopener noreferrer"><div class="album-cover"><div class="album-cover-top"><span class="album-index">#02</span></div><div class="album-icon-stage"><img class="app-icon-img" src="./assets/icons/oyamamori.png" alt="おやまもり アプリアイコン" width="128" height="128" decoding="async"></div><span class="cover-action-btn" aria-hidden="true">↗</span></div><div class="album-info"><h3 class="album-title">おやまもり</h3><div class="album-meta-row"><span class="album-tag">見守り・詐欺対策</span></div></div></a>
+          <a class="album-card" href="https://apps.apple.com/jp/app/id6847185131" target="_blank" rel="noopener noreferrer"><div class="album-cover"><div class="album-cover-top"><span class="album-index">#03</span></div><div class="album-icon-stage"><img class="app-icon-img" src="./assets/icons/hoshibi.png" alt="ほしび アプリアイコン" width="128" height="128" decoding="async"></div><span class="cover-action-btn" aria-hidden="true">↗</span></div><div class="album-info"><h3 class="album-title">ほしび - 外干しスコア</h3><div class="album-meta-row"><span class="album-tag">洗濯・天気</span></div></div></a>
+          <a class="album-card" href="https://apps.apple.com/jp/app/id6847158229" target="_blank" rel="noopener noreferrer"><div class="album-cover"><div class="album-cover-top"><span class="album-index">#04</span><span class="album-us-pill">US</span></div><div class="album-icon-stage"><img class="app-icon-img" src="./assets/icons/dry-day-shiba.png" alt="休肝しば アプリアイコン" width="128" height="128" decoding="async"></div><span class="cover-action-btn" aria-hidden="true">↗</span></div><div class="album-info"><h3 class="album-title">休肝しば / Dry Day Shiba</h3><div class="album-meta-row"><span class="album-tag">休肝日・節酒</span><span class="album-us-inline">US展開</span></div></div></a>
         </div>
 
         <p id="apps-count-note" class="apps-count-note">表示中: 17 / 全 17 アプリ（USストア展開 8本）</p>
       </section>
 
-      <!-- 6. About & Artist Pick（Now · 2026年12月） -->
+      <!-- 7. About & Artist Pick（Now · 2026年12月） -->
       <section id="now" class="content-section" aria-labelledby="now-title">
         <div class="section-head">
           <div>
@@ -393,14 +500,14 @@
               <div class="about-top">
                 <div>
                   <span class="section-kicker">ABOUT STUDIO</span>
-                  <h3 class="about-heading">1人＋12体のAIで回す<br>ソロプレナー事業スタジオ</h3>
+                  <h3 class="about-heading">1人＋15体のAIで回す<br>ソロプレナー事業スタジオ</h3>
                 </div>
-                <div class="about-rank-badge" aria-label="17 Apps and 12 AI Agents">
+                <div class="about-rank-badge" aria-label="17 Apps and 15 AI Agents">
                   <span class="about-rank-big">17 Apps</span>
-                  <span class="about-rank-sub">12 AI TEAM</span>
+                  <span class="about-rank-sub">15 AI TEAM</span>
                 </div>
               </div>
-              <p class="about-copy">人間オーナーは「何を作るか・誰に届けるか・品質基準を満たしているか」の意思決定と審美眼に集中し、12体の専門AIエージェントが開発・ASO・動画運用・法人提案・24時間一次対応までを並列実行しています。toCアプリ、法人AI支援、公開ハブの3拠点で全活動を発信しています。</p>
+              <p class="about-copy">人間オーナーは「何を作るか・誰に届けるか・品質基準を満たしているか」の意思決定と審美眼に集中し、15体の専門AIエージェントが開発・監視QA・ASO・動画運用・法人提案・経営データ分析・24時間一次対応までを並列実行しています。toCアプリ、法人AI支援、公開ハブの3拠点で全活動を発信しています。</p>
             </div>
 
             <div id="ecosystem-grid" class="eco-grid">
@@ -433,13 +540,13 @@
               </li>
               <li class="now-item">
                 <span class="now-tag">AI OPS</span>
-                <h3 class="now-item-title">1人＋12体のAIオペレーション実戦検証</h3>
-                <p class="now-item-detail">ローカルMacと24時間常時稼働サーバーを組み合わせ、開発・グロース・営業・顧客対応の再現性と品質ガードレールを磨いています。</p>
+                <h3 class="now-item-title">1人＋15体のAIオペレーション実戦検証</h3>
+                <p class="now-item-detail">MacBook Pro（M4 Pro）と Mac mini（M4 / 24時間常時稼働）を Tailscale メッシュで接続し、開発・監視QA・グロース・営業・経営分析を並列実行中。</p>
               </li>
               <li class="now-item">
                 <span class="now-tag">GROWTH</span>
                 <h3 class="now-item-title">次期アプリ開発と自動マーケ基盤の拡張</h3>
-                <p class="now-item-detail">ショート動画量産、SEO自動配信、ASO検証を連動させ、公開後の伸びまで仕組み化するパイプラインを強化しています。</p>
+                <p class="now-item-detail">ショート動画量産、SEO毎日自動配信、ASO検証を連動させ、公開後の伸びまで仕組み化するパイプラインを強化しています。</p>
               </li>
             </ul>
 
@@ -473,11 +580,11 @@
     </main>
   </div>
 
-  <!-- 7. Bottom Sticky "Now Playing" Bar -->
+  <!-- 8. Bottom Sticky "Now Playing" Bar -->
   <aside class="now-playing-bar" aria-label="Now Playing ハイライトバー">
     <div class="np-left">
-      <div id="np-art" class="np-art" style="background: linear-gradient(135deg, #1DB954, #0A4D24);" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+      <div id="np-art" class="np-art" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.8"/><rect x="14" y="3" width="7" height="7" rx="1.8"/><rect x="3" y="14" width="7" height="7" rx="1.8"/><rect x="14" y="14" width="7" height="7" rx="1.8"/></svg>
       </div>
       <div class="np-meta">
         <p id="np-title" class="np-title">Now Building: こまらない — 17本公開中</p>

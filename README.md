@@ -1,6 +1,6 @@
 # Solopreneur Activity Hub
 
-**じょん（UIHEON JEONG）** のソロプレナー × AI 1人会社（1人＋12体のAIチーム体制）の活動ハブサイトです。Spotify Desktop / Mobile Artist App に着想を得たダーク UI で、活動の5本柱・12体のAIチーム・公開中の iOS アプリ 17本・Now（Artist Pick）を一望できます。
+**じょん（UIHEON JEONG）** のソロプレナー × AI 1人会社（1人＋15体のAIチーム体制）の活動ハブサイトです。Spotify ダーク UI の操作性と Shopify Editions / Live Globe に着想を得たオブシディアン・ガラスデザインを融合し、活動の5本柱・3D回転地球儀＆Tailscaleインフラ構成・15体のAIチーム・実アイコン付き公開iOSアプリ17本・Now（Artist Pick）を一望できます。
 
 - **公開 URL**: https://yoshimasatech.github.io/solopreneur/
 - **自社アプリ（toC）**: https://komaranai.com/
@@ -12,17 +12,18 @@
 
 ```text
 .
-├── index.html   # メインページ（SEO / no-JS フォールバック付き）
-├── styles.css   # Spotify着想ダークUIスタイル（デスクトップ2カラム＋モバイルミニプレイヤー）
-├── app.js       # data.json 読み込み・絞り込みUI・Now Playing ハイライトツアー制御
-├── data.json    # 5本柱・AIチーム12体・公開アプリ17本・Now の単一データソース
-├── favicon.svg  # Spotify風ダーク＋グリーン ファビコン
-└── og.png       # OGP 画像（1200×630）
+├── index.html          # メインページ（SEO / no-JS フォールバック付き）
+├── styles.css          # オブシディアン・ダークスタジオUI（デスクトップ2カラム＋モバイルミニプレイヤー）
+├── app.js              # data.json 読み込み・3Dドットマトリクス地球儀・Tailscaleトポロジー・絞り込みUI・Now Playing制御
+├── data.json           # 5本柱・インフラ構成・AIチーム15体・公開アプリ17本・Now の単一データソース
+├── assets/icons/*.png  # 公開中の自社iOSアプリ17本の公式アプリアイコン
+├── favicon.svg         # オリジナル幾何学ブランドエンブレム
+└── og.png              # OGP 画像（1200×630）
 ```
 
 ## コンテンツの更新方法
 
-メトリクス、AIエージェント一覧、公開アプリ、Now（今月の注力事項）などの更新は `data.json` を編集して `main` ブランチへ push するだけで反映されます。
+メトリクス、インフラ構成、AIエージェント一覧、公開アプリ、Now（今月の注力事項）などの更新は `data.json` を編集して `main` ブランチへ push するだけで反映されます。
 
 ```bash
 # 1. data.json を編集（必要に応じて index.html のフォールバックも同期）
@@ -30,7 +31,7 @@
 python3 -m json.tool data.json > /dev/null
 
 # 3. コミット & main へ反映（GitHub Pages が自動更新）
-git add data.json
+git add .
 git commit -m "Update solopreneur activity data"
 git push origin main
 ```
@@ -41,12 +42,3 @@ git push origin main
 python3 -m http.server 8080
 # http://localhost:8080/ をブラウザで開く
 ```
-
-## カスタムドメインを後から設定する方法
-
-HTML / CSS / JS 内のアセット参照はすべて相対パス（`./styles.css` など）になっているため、カスタムドメインのルート公開にもそのまま対応します。
-
-1. リポジトリの **Settings → Pages → Custom domain** に希望ドメインを入力して保存（`CNAME` ファイルが作成されます）。
-2. 利用中の DNS で対象ドメインの `CNAME` レコード（サブドメインの場合）または `A` / `AAAA` レコード（Apex ドメインの場合）を GitHub Pages に向ける。
-3. DNS 反映後、**Enforce HTTPS** を有効化。
-4. `index.html` の `canonical` / `og:url` / `og:image` / `twitter:image` と `data.json` の `meta.siteUrl` をカスタムドメインへ更新して push。
