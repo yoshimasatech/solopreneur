@@ -1,6 +1,6 @@
 # Solopreneur Activity Hub
 
-**じょん（UIHEON JEONG）** のソロプレナー × AI 1人会社（1人＋12体のAIチーム体制）の活動ハブサイトです。
+**じょん（UIHEON JEONG）** のソロプレナー × AI 1人会社（1人＋12体のAIチーム体制）の活動ハブサイトです。Spotify Desktop / Mobile Artist App に着想を得たダーク UI で、活動の5本柱・12体のAIチーム・公開中の iOS アプリ 17本・Now（Artist Pick）を一望できます。
 
 - **公開 URL**: https://yoshimasatech.github.io/solopreneur/
 - **自社アプリ（toC）**: https://komaranai.com/
@@ -13,10 +13,10 @@
 ```text
 .
 ├── index.html   # メインページ（SEO / no-JS フォールバック付き）
-├── styles.css   # スタイル（ライト / ダーク対応・レスポンシブ）
-├── app.js       # data.json 読み込み・絞り込みUI・テーマ切替
-├── data.json    # メトリクス・AI体制・活動5本柱・アプリ17本・Now の単一データソース
-├── favicon.svg  # ファビコン
+├── styles.css   # Spotify着想ダークUIスタイル（デスクトップ2カラム＋モバイルミニプレイヤー）
+├── app.js       # data.json 読み込み・絞り込みUI・Now Playing ハイライトツアー制御
+├── data.json    # 5本柱・AIチーム12体・公開アプリ17本・Now の単一データソース
+├── favicon.svg  # Spotify風ダーク＋グリーン ファビコン
 └── og.png       # OGP 画像（1200×630）
 ```
 

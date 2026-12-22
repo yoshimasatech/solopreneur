@@ -3,63 +3,64 @@
     "updatedAt": "2026年12月",
     "siteTitle": "じょん（UIHEON JEONG）| Solopreneur × AI 1-Person Company",
     "siteUrl": "https://yoshimasatech.github.io/solopreneur/",
-    "handle": "じょん（UIHEON JEONG）",
-    "role": "Solopreneur × AI 1-Person Company"
+    "handle": "じょん",
+    "latinName": "UIHEON JEONG",
+    "role": "Solopreneur × AI 1-Person Company",
+    "verifiedLabel": "認証済みソロプレナー · Verified Solopreneur"
   },
   "hero": {
-    "eyebrow": "SOLOPRENEUR × AI 1-PERSON COMPANY",
-    "headline": "1人と12体のAIチームで、\nアプリも事業も並列で回す。",
-    "subtitle": "自社iOSアプリ「こまらない」（17本公開・US展開8本）、法人向けAI導入・開発「じょん総合研究所」、そしてSNS・SEO・動画の自動グロースまで。人間は方針・審美眼・最終承認に集中し、12体の専門AIエージェントと実戦運用する1人AI会社の活動ハブです。",
+    "displayName": "じょん",
+    "latinName": "UIHEON JEONG",
+    "subline": "17 公開アプリ · US展開 8本 · 12体のAIチームで5事業を並列稼働中",
+    "bio": "自社iOSアプリ「こまらない」、法人AI導入・開発「じょん総合研究所」、自動グロース基盤を1人＋12体の専門AIエージェントで同時並行運営する1人AI会社スタジオ。",
     "primaryLinks": [
       {
         "label": "komaranai.com",
-        "sub": "自社アプリ (toC)",
+        "sub": "自社アプリ · 17 apps",
         "url": "https://komaranai.com/",
-        "accent": true
+        "accent": true,
+        "art": { "from": "#1DB954", "to": "#0d5c2b", "glyph": "K" }
       },
       {
         "label": "jeonglab.net",
-        "sub": "法人AI・開発 (toB)",
+        "sub": "法人AI・開発 · toB",
         "url": "https://jeonglab.net/",
-        "accent": false
+        "accent": false,
+        "art": { "from": "#536DFE", "to": "#281D6B", "glyph": "JL" }
       },
       {
         "label": "App Store",
-        "sub": "公開アプリ 17本",
+        "sub": "公開アプリ 17本 · US 8",
         "url": "https://apps.apple.com/jp/developer/id1891974651",
-        "accent": false
+        "accent": false,
+        "art": { "from": "#0EA5E9", "to": "#0C4A6E", "glyph": "17" }
       },
       {
         "label": "GitHub",
-        "sub": "@yoshimasatech",
+        "sub": "@yoshimasatech · OSS",
         "url": "https://github.com/yoshimasatech",
-        "accent": false
+        "accent": false,
+        "art": { "from": "#F59E0B", "to": "#78350F", "glyph": "GH" }
       }
     ],
     "metrics": [
       {
         "value": "17",
-        "unit": "本",
+        "unit": "Apps",
         "label": "公開 iOS アプリ",
-        "detail": "うち US ストア展開 8本"
+        "detail": "USストア展開 8本"
       },
       {
         "value": "12",
-        "unit": "体",
+        "unit": "AI",
         "label": "稼働 AI チーム",
         "detail": "ローカル＋常時稼働サーバー"
       },
       {
         "value": "5",
-        "unit": "本柱",
-        "label": "活動領域",
+        "unit": "Pillars",
+        "label": "並列事業領域",
         "detail": "toC・toB・成長・AI・研究"
-      },
-      {
-        "value": "2",
-        "unit": "サイト連携",
-        "label": "公開拠点と接続",
-        "detail": "komaranai.com / jeonglab.net"
       }
     ]
   },
@@ -86,190 +87,243 @@
       "current": true
     }
   ],
+  "pillars": [
+    {
+      "number": "1",
+      "category": "toC Apps",
+      "title": "自社 iOS アプリブランド「こまらない」",
+      "nowPlayingTitle": "Now Building: こまらない — 17本公開中",
+      "nowPlayingSub": "自社 iOS アプリブランド · US展開 8本",
+      "description": "暮らしや仕事の小さな困りごとを「1アプリ1機能」で軽やかに解決。App Storeで17本公開中（うち8本はUSストア展開）。",
+      "metric": "17 apps · US 8",
+      "highlights": ["17本公開中", "US展開 8本", "1アプリ1機能"],
+      "art": { "from": "#1DB954", "to": "#0A4D24", "icon": "apps" },
+      "link": {
+        "label": "komaranai.com",
+        "url": "https://komaranai.com/"
+      }
+    },
+    {
+      "number": "2",
+      "category": "AI Organization",
+      "title": "AI 自律組織の実験・運用（1人＋12体）",
+      "nowPlayingTitle": "AI 自律組織 — 1人＋12体の並列運用",
+      "nowPlayingSub": "ローカル Mac ＋ 24時間常時稼働サーバー",
+      "description": "ローカルMac＋常時稼働サーバーの2拠点構成で、開発・マーケ・営業・顧客対応・Web更新を4ユニット12体で分業・半自動化。",
+      "metric": "12 AI agents",
+      "highlights": ["2拠点構成", "4ユニット12体", "半自律ワークフロー"],
+      "art": { "from": "#10B981", "to": "#064E3B", "icon": "ai" },
+      "link": {
+        "label": "体制図へ",
+        "url": "#ai-team"
+      }
+    },
+    {
+      "number": "3",
+      "category": "toB Studio",
+      "title": "法人向け AI 導入・開発「じょん総合研究所」",
+      "nowPlayingTitle": "じょん総合研究所 — 法人AI導入・開発",
+      "nowPlayingSub": "生成AI組み込み · Web / Mobile · DX自動化",
+      "description": "生成AI組み込み開発、Web・モバイルアプリ開発、DX・業務自動化を支援。現場で即戦力となる仕組みを設計・実装。",
+      "metric": "toB AI & DX",
+      "highlights": ["生成AI組み込み", "Web / Mobile", "DX・自動化"],
+      "art": { "from": "#6366F1", "to": "#1E1B4B", "icon": "studio" },
+      "link": {
+        "label": "jeonglab.net",
+        "url": "https://jeonglab.net/"
+      }
+    },
+    {
+      "number": "4",
+      "category": "Growth Automation",
+      "title": "SNS・SEO・動画の自動グロース運用",
+      "nowPlayingTitle": "Growth Automation — 24時間自動集客",
+      "nowPlayingSub": "TikTok / IG 量産 · SEO毎日配信 · 動画自動制作",
+      "description": "TikTok / Instagram の予約・量産パイプライン、SEO記事の毎日自動配信、データ活用型の動画自動制作を運用。",
+      "metric": "24h auto",
+      "highlights": ["TikTok / IG 量産", "SEO毎日自動配信", "動画自動制作"],
+      "art": { "from": "#EC4899", "to": "#500724", "icon": "growth" },
+      "link": {
+        "label": "Nowを見る",
+        "url": "#now"
+      }
+    },
+    {
+      "number": "5",
+      "category": "R&D / OSS",
+      "title": "研究・教育・OSS / 実験プロダクト",
+      "nowPlayingTitle": "R&D / OSS — 松尾・岩澤研 & SwiftUI OSS",
+      "nowPlayingSub": "日本語AI Skills · notelet · 実験プロダクト",
+      "description": "東京大学 松尾・岩澤研究室関連（インターン・AIエンジニアリング講座）、日本語AI Skills基盤、SwiftUI OSS（notelet）を展開。",
+      "metric": "東大松尾研・OSS",
+      "highlights": ["松尾・岩澤研関連", "日本語AI Skills", "SwiftUI OSS"],
+      "art": { "from": "#F59E0B", "to": "#451A03", "icon": "rnd" },
+      "link": {
+        "label": "GitHub",
+        "url": "https://github.com/yoshimasatech"
+      }
+    }
+  ],
   "aiOrganization": {
-    "title": "1人＋12体のAIチーム体制",
-    "lead": "オーナーは「何を作るか・誰に届けるか・品質基準を満たしているか」の意思決定と最終承認に集中。設計・実装・マーケティング・法人提案・顧客対応・基盤強化を4ユニット・12体の専門AIエージェントが並列で実行します。",
+    "title": "1人＋12体のAIチーム",
+    "lead": "人間は方針・審美眼・最終承認に集中し、4ユニット12体の専門AIエージェントがローカルMacと24時間常時稼働サーバーの2拠点で並列稼働します。",
     "owner": {
       "name": "じょん（Owner / Human-in-the-Loop）",
-      "focus": "方向性の決定・プロダクトの審美眼・優先順位付け・最終承認",
-      "cadence": "ローカル環境 ＋ 24時間常時稼働サーバーの2拠点運用"
+      "focus": "方針・審美眼・優先順位付け・最終承認",
+      "cadence": "Local Mac ＋ Always-On Server"
     },
     "workflow": [
       {
         "step": "01",
-        "title": "起票・方針設計",
-        "detail": "オーナーが課題・狙い・制約を定義し、担当ユニットへ並列ディスパッチ。"
+        "title": "方針・起票",
+        "detail": "課題・狙い・品質基準を定義し、担当ユニットへ並列ディスパッチ。"
       },
       {
         "step": "02",
-        "title": "12体による並列実行",
-        "detail": "開発・ASO・動画運用・提案資料・顧客一次対応を各AIが専門分担して進行。"
+        "title": "12体で並列実行",
+        "detail": "開発・ASO・ショート動画・提案資料・24h顧客一次対応を専門分担。"
       },
       {
         "step": "03",
-        "title": "品質確認・最終承認",
-        "detail": "成果物と検証ログをオーナーが確認し、公開・リリース・次施策を判断。"
+        "title": "検証・最終承認",
+        "detail": "成果物とログをオーナーが審美眼でレビューし、リリースを判断。"
       }
     ],
     "units": [
       {
         "id": "product",
         "code": "UNIT 01",
-        "name": "プロダクト開発・Web基盤",
-        "summary": "iOSアプリの実装からWebサイト更新・技術提案までを高速に回す開発コア。",
+        "name": "プロダクト開発",
+        "fullName": "プロダクト開発・Web基盤",
+        "summary": "iOSアプリ実装からWeb公開・技術提案までを高速に回す開発コア。",
+        "palette": { "from": "#1DB954", "to": "#064E3B" },
         "agents": [
           {
             "name": "iOS開発エンジニア",
             "role": "SwiftUI実装・機能拡張・リリース検証",
-            "mode": "ローカル"
+            "mode": "ACTIVE",
+            "location": "ローカル",
+            "icon": "code"
           },
           {
             "name": "ITコーポレート",
             "role": "公開サイト更新・構成整理・技術提案",
-            "mode": "ローカル"
+            "mode": "ACTIVE",
+            "location": "ローカル",
+            "icon": "globe"
           }
         ]
       },
       {
         "id": "growth",
         "code": "UNIT 02",
-        "name": "グロース・マーケ・調査",
+        "name": "グロース・マーケ",
+        "fullName": "グロース・マーケ・調査",
         "summary": "市場調査からASO、ショート動画運用まで継続的な集客を回す成長チーム。",
+        "palette": { "from": "#F43F5E", "to": "#881337" },
         "agents": [
           {
             "name": "アプリマーケ責任者",
             "role": "グロース戦略・KPI整理・施策ディレクション",
-            "mode": "ローカル"
+            "mode": "ACTIVE",
+            "location": "ローカル",
+            "icon": "trend"
           },
           {
             "name": "ASO・広告係",
             "role": "ストア最適化・キーワード検証・広告運用設計",
-            "mode": "ローカル"
+            "mode": "ACTIVE",
+            "location": "ローカル",
+            "icon": "search"
           },
           {
             "name": "TikTok運用",
             "role": "ショート動画企画・投稿パイプライン運用",
-            "mode": "自動連携"
+            "mode": "24H",
+            "location": "自動連携",
+            "icon": "video"
           },
           {
             "name": "市場調査チーム",
             "role": "カテゴリ分析・競合調査・次期アプリ企画検証",
-            "mode": "ローカル"
+            "mode": "ACTIVE",
+            "location": "ローカル",
+            "icon": "compass"
           }
         ]
       },
       {
         "id": "b2b",
         "code": "UNIT 03",
-        "name": "B2B 事業・顧客対応",
+        "name": "B2B・顧客対応",
+        "fullName": "B2B 事業・顧客対応",
         "summary": "法人相談の整理・提案資料づくりから、24時間体制の一次対応までを担当。",
+        "palette": { "from": "#6366F1", "to": "#312E81" },
         "agents": [
           {
             "name": "営業責任者",
             "role": "法人ヒアリング整理・要件定義・提案設計",
-            "mode": "ローカル"
+            "mode": "ACTIVE",
+            "location": "ローカル",
+            "icon": "briefcase"
           },
           {
             "name": "資料作成チーム",
             "role": "提案書・構成案・導入ドキュメント制作",
-            "mode": "ローカル"
+            "mode": "ACTIVE",
+            "location": "ローカル",
+            "icon": "doc"
           },
           {
             "name": "顧客自動対応",
             "role": "問い合わせ分類・一次回答ドラフト・連携処理",
-            "mode": "自動連携"
+            "mode": "24H",
+            "location": "自動連携",
+            "icon": "chat"
           },
           {
             "name": "24時間常時稼働サブ",
             "role": "常時稼働サーバーでの夜間・休日一次対応と監視",
-            "mode": "24h常時稼働"
+            "mode": "24H",
+            "location": "24hサーバー",
+            "icon": "server"
           }
         ]
       },
       {
         "id": "ops",
         "code": "UNIT 04",
-        "name": "推進・基盤強化",
+        "name": "推進・基盤",
+        "fullName": "推進・基盤強化",
         "summary": "横断プロジェクトの進行管理と、AIスキル・自動化基盤の継続的アップデート。",
+        "palette": { "from": "#F59E0B", "to": "#78350F" },
         "agents": [
           {
             "name": "事業推進部",
             "role": "進捗統合・優先順位調整・意思決定サポート",
-            "mode": "ローカル"
+            "mode": "ACTIVE",
+            "location": "ローカル",
+            "icon": "layers"
           },
           {
             "name": "skills導入マスター",
             "role": "AIスキル整備・運用手順の標準化・生産性改善",
-            "mode": "ローカル"
+            "mode": "ACTIVE",
+            "location": "ローカル",
+            "icon": "spark"
           }
         ]
       }
     ]
   },
-  "pillars": [
-    {
-      "number": "01",
-      "category": "toC Apps",
-      "title": "自社 iOS アプリブランド「こまらない」",
-      "description": "暮らしや仕事の小さな困りごとを「1アプリ1機能」で軽やかに解決。現在17本をApp Storeで公開中（うち8本はUSストア展開）、次期アプリも並行開発しています。",
-      "highlights": ["17本公開中", "US展開 8本", "1アプリ1機能"],
-      "link": {
-        "label": "komaranai.com を見る",
-        "url": "https://komaranai.com/"
-      }
-    },
-    {
-      "number": "02",
-      "category": "toB Studio",
-      "title": "法人向け AI 導入・開発「じょん総合研究所」",
-      "description": "生成AI組み込み開発、Web・モバイルアプリ開発、DX・業務自動化を支援。NFCデジタル名刺SaaSやLINE顧客対応自動化など、現場で即戦力となる仕組みを設計・実装します。",
-      "highlights": ["生成AI組み込み", "Web / Mobile", "DX・自動化"],
-      "link": {
-        "label": "jeonglab.net を見る",
-        "url": "https://jeonglab.net/"
-      }
-    },
-    {
-      "number": "03",
-      "category": "Growth Automation",
-      "title": "SNS・SEO・動画の自動グロース運用",
-      "description": "TikTok / Instagram の予約・量産パイプライン、SEO記事の毎日自動配信、データ活用型の動画自動制作パイプラインを構築し、少人数でも止まらない集客基盤を運用しています。",
-      "highlights": ["TikTok / IG 量産", "SEO毎日自動配信", "動画自動制作"],
-      "link": null
-    },
-    {
-      "number": "04",
-      "category": "AI Organization",
-      "title": "AI 自律組織の実験・運用（1人＋12体）",
-      "description": "ローカル環境＋常時稼働サーバーの2拠点構成で、開発・マーケ・営業・顧客対応・Web更新を分業・半自動化。1人でどこまで高品質に事業を並列推進できるかを日々検証しています。",
-      "highlights": ["2拠点構成", "4ユニット12体", "半自律ワークフロー"],
-      "link": {
-        "label": "体制図を見る",
-        "url": "#ai-team"
-      }
-    },
-    {
-      "number": "05",
-      "category": "R&D / OSS",
-      "title": "研究・教育・OSS / 実験プロダクト",
-      "description": "東京大学 松尾・岩澤研究室関連（インターン・AIエンジニアリング講座）、日本語AI Skillsプラットフォーム開発、SwiftUI OSS（notelet）、Web実験作（デジタルチェキ等）まで幅広く取り組んでいます。",
-      "highlights": ["松尾・岩澤研関連", "日本語AI Skills", "SwiftUI OSS / Web実験"],
-      "link": {
-        "label": "GitHub を見る",
-        "url": "https://github.com/yoshimasatech"
-      }
-    }
-  ],
   "apps": {
     "developerUrl": "https://apps.apple.com/jp/developer/id1891974651",
     "brandUrl": "https://komaranai.com/",
     "categories": [
       { "id": "all", "label": "すべて" },
       { "id": "us", "label": "US展開" },
-      { "id": "health", "label": "ヘルス・習慣" },
-      { "id": "life", "label": "暮らし・実用" },
-      { "id": "work", "label": "仕事・AI・管理" },
-      { "id": "creative", "label": "カメラ・推し活・記録" }
+      { "id": "life-health", "label": "暮らし・健康" },
+      { "id": "work-creative", "label": "仕事・クリエイティブ" }
     ],
     "items": [
       {
@@ -278,7 +332,8 @@
         "id": "id6847225649",
         "tag": "ヘルスケア",
         "group": "health",
-        "us": false
+        "us": false,
+        "art": { "from": "#0D9488", "to": "#064E3B", "accent": "#5EEAD4", "label": "STRETCH", "glyph": "timer" }
       },
       {
         "index": "02",
@@ -286,7 +341,8 @@
         "id": "id6843090350",
         "tag": "見守り・詐欺対策",
         "group": "life",
-        "us": false
+        "us": false,
+        "art": { "from": "#EA580C", "to": "#7C2D12", "accent": "#FDBA74", "label": "SHIELD", "glyph": "shield" }
       },
       {
         "index": "03",
@@ -294,7 +350,8 @@
         "id": "id6847185131",
         "tag": "洗濯・天気",
         "group": "life",
-        "us": false
+        "us": false,
+        "art": { "from": "#0284C7", "to": "#0C4A6E", "accent": "#7DD3FC", "label": "HOSHIBI", "glyph": "sun" }
       },
       {
         "index": "04",
@@ -302,7 +359,8 @@
         "id": "id6847158229",
         "tag": "休肝日・節酒",
         "group": "health",
-        "us": true
+        "us": true,
+        "art": { "from": "#D97706", "to": "#78350F", "accent": "#FDE68A", "label": "DRY DAY", "glyph": "shiba" }
       },
       {
         "index": "05",
@@ -310,7 +368,8 @@
         "id": "id6846467799",
         "tag": "目の休憩",
         "group": "health",
-        "us": true
+        "us": true,
+        "art": { "from": "#059669", "to": "#064E3B", "accent": "#6EE7B7", "label": "BLINK", "glyph": "eye" }
       },
       {
         "index": "06",
@@ -318,7 +377,8 @@
         "id": "id6845829089",
         "tag": "予定とメールの秘書",
         "group": "work",
-        "us": false
+        "us": false,
+        "art": { "from": "#4F46E5", "to": "#1E1B4B", "accent": "#A5B4FC", "label": "HISHO", "glyph": "calendar" }
       },
       {
         "index": "07",
@@ -326,7 +386,8 @@
         "id": "id6845969977",
         "tag": "推し活まとめ動画",
         "group": "creative",
-        "us": false
+        "us": false,
+        "art": { "from": "#DB2777", "to": "#701A75", "accent": "#F9A8D4", "label": "GENMATO", "glyph": "film" }
       },
       {
         "index": "08",
@@ -334,7 +395,8 @@
         "id": "id6843186851",
         "tag": "AI面接練習",
         "group": "work",
-        "us": false
+        "us": false,
+        "art": { "from": "#2563EB", "to": "#1E3A8A", "accent": "#93C5FD", "label": "NAITEI AI", "glyph": "mic" }
       },
       {
         "index": "09",
@@ -342,7 +404,8 @@
         "id": "id6840359491",
         "tag": "平成デジカメ",
         "group": "creative",
-        "us": true
+        "us": true,
+        "art": { "from": "#7C3AED", "to": "#3B0764", "accent": "#DDD6FE", "label": "2004 CAM", "glyph": "camera" }
       },
       {
         "index": "10",
@@ -350,7 +413,8 @@
         "id": "id6832278208",
         "tag": "フリマ送料判定",
         "group": "life",
-        "us": false
+        "us": false,
+        "art": { "from": "#0891B2", "to": "#164E63", "accent": "#67E8F9", "label": "SHIPPING", "glyph": "box" }
       },
       {
         "index": "11",
@@ -358,7 +422,8 @@
         "id": "id6836455855",
         "tag": "韓国旅行マップ",
         "group": "life",
-        "us": false
+        "us": false,
+        "art": { "from": "#E11D48", "to": "#881337", "accent": "#FDA4AF", "label": "DAMOWA", "glyph": "pin" }
       },
       {
         "index": "12",
@@ -366,7 +431,8 @@
         "id": "id6829429954",
         "tag": "習慣化RPG",
         "group": "health",
-        "us": true
+        "us": true,
+        "art": { "from": "#16A34A", "to": "#14532D", "accent": "#86EFAC", "label": "LIFE RPG", "glyph": "sword" }
       },
       {
         "index": "13",
@@ -374,7 +440,8 @@
         "id": "id6833047646",
         "tag": "コスメ管理・期限",
         "group": "life",
-        "us": false
+        "us": false,
+        "art": { "from": "#EC4899", "to": "#831843", "accent": "#FBCFE8", "label": "COSME", "glyph": "sparkle" }
       },
       {
         "index": "14",
@@ -382,7 +449,8 @@
         "id": "id6816020900",
         "tag": "カップルアルバム",
         "group": "creative",
-        "us": true
+        "us": true,
+        "art": { "from": "#F43F5E", "to": "#4C0519", "accent": "#FECDD3", "label": "FUTARIE", "glyph": "heart" }
       },
       {
         "index": "15",
@@ -390,7 +458,8 @@
         "id": "id6767991849",
         "tag": "サブスク管理",
         "group": "work",
-        "us": true
+        "us": true,
+        "art": { "from": "#CA8A04", "to": "#422006", "accent": "#FEF08A", "label": "SUBKING", "glyph": "crown" }
       },
       {
         "index": "16",
@@ -398,7 +467,8 @@
         "id": "id6762851507",
         "tag": "案件時給計算",
         "group": "work",
-        "us": true
+        "us": true,
+        "art": { "from": "#0D9488", "to": "#134E4A", "accent": "#99F6E4", "label": "TIMEPAY", "glyph": "clock" }
       },
       {
         "index": "17",
@@ -406,13 +476,14 @@
         "id": "id6761895491",
         "tag": "AI自動整理メモ",
         "group": "work",
-        "us": true
+        "us": true,
+        "art": { "from": "#3B82F6", "to": "#172554", "accent": "#BFDBFE", "label": "MEMORU", "glyph": "note" }
       }
     ]
   },
   "now": {
     "period": "2026年12月",
-    "lead": "いま注力していること",
+    "lead": "Artist Pick · いま注力していること",
     "items": [
       {
         "tag": "APPS",
@@ -422,7 +493,7 @@
       {
         "tag": "AI OPS",
         "title": "1人＋12体のAIオペレーション実戦検証",
-        "detail": "ローカル環境と24時間常時稼働サーバーを組み合わせ、開発・グロース・営業・顧客対応の再現性と品質ガードレールを磨いています。"
+        "detail": "ローカルMacと24時間常時稼働サーバーを組み合わせ、開発・グロース・営業・顧客対応の再現性と品質ガードレールを磨いています。"
       },
       {
         "tag": "GROWTH",
