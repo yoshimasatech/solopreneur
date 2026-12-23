@@ -162,14 +162,6 @@
       <section class="artist-hero" aria-labelledby="hero-display-title">
         <div class="artist-hero-grid">
           <div>
-            <div class="verified-row">
-              <svg class="verified-icon" viewBox="0 0 24 24" aria-hidden="true">
-                <path fill="#3D91F4" d="M12 2l2.6 1.7 3.1-.3 1.3 2.8 2.8 1.3-.3 3.1L23.2 12l-1.7 2.6.3 3.1-2.8 1.3-1.3 2.8-3.1-.3L12 23.2l-2.6-1.7-3.1.3-1.3-2.8-2.8-1.3.3-3.1L.8 12l1.7-2.6-.3-3.1 2.8-1.3 1.3-2.8 3.1.3z"/>
-                <path fill="#FFFFFF" d="M10.3 15.6l-3.1-3.1 1.4-1.4 1.7 1.7 4.7-4.7 1.4 1.4z"/>
-              </svg>
-              <span id="verified-label">認証済みソロプレナー · Verified Solopreneur</span>
-            </div>
-
             <div class="hero-name-row">
               <h1 id="hero-display-title" class="hero-display-title">じょん</h1>
               <span id="hero-latin-tag" class="hero-latin-tag">UIHEON JEONG</span>
@@ -189,10 +181,6 @@
 
       <!-- 2. Action Row -->
       <div class="action-row">
-        <button id="hero-play-btn" class="hero-play-btn" type="button" aria-label="ハイライトツアーを再生">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.6-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"/></svg>
-        </button>
-
         <div id="hero-action-pills" class="action-pills">
           <a class="action-pill is-featured" href="https://komaranai.com/" target="_blank" rel="noopener noreferrer">komaranai.com <span aria-hidden="true">↗</span></a>
           <a class="action-pill" href="https://jeonglab.net/" target="_blank" rel="noopener noreferrer">jeonglab.net <span aria-hidden="true">↗</span></a>
@@ -206,40 +194,38 @@
         </span>
       </div>
 
-      <!-- 3. Popular / 活動の5本柱（Interactive Tracklist） -->
+      <!-- 3. Popular / 活動の5本柱 -->
       <section id="pillars" class="content-section" aria-labelledby="pillars-title">
         <div class="section-head">
           <div>
             <p class="section-kicker">POPULAR · 5 PILLARS</p>
             <h2 id="pillars-title" class="section-title">活動の5本柱</h2>
           </div>
-          <p class="section-hint">行をクリックすると Now Playing に読み込み</p>
         </div>
 
         <div id="pillars-tracklist" class="tracklist" role="list">
-          <div class="track-row is-active" role="listitem" tabindex="0">
+          <a class="track-row" role="listitem" href="https://komaranai.com/" target="_blank" rel="noopener noreferrer">
             <div class="track-index-cell">
               <span class="track-num">1</span>
-              <span class="track-active-eq eq-bars" aria-hidden="true"><span></span><span></span><span></span></span>
             </div>
-            <div class="track-art" style="color: #34d399; background: radial-gradient(circle at 30% 25%, rgba(29, 185, 84, 0.2), #13161b);">01</div>
+            <div class="track-art" style="color: #34d399; background: radial-gradient(circle at 30% 25%, rgba(29, 185, 84, 0.2), #13161b);" aria-hidden="true">01</div>
             <div class="track-main">
               <div class="track-title-line"><h3 class="track-title">自社 iOS アプリブランド「こまらない」</h3><span class="track-cat-pill">toC Apps</span></div>
               <p class="track-desc">暮らしや仕事の小さな困りごとを「1アプリ1機能」で軽やかに解決。App Storeで17本公開中（うち8本はUSストア展開）。</p>
             </div>
             <span class="track-metric">17 apps · US 8</span>
-            <a class="track-ext-link" href="https://komaranai.com/" target="_blank" rel="noopener noreferrer" aria-label="komaranai.com を開く">↗</a>
-          </div>
-          <div class="track-row" role="listitem" tabindex="0">
+            <span class="track-ext-link" aria-hidden="true">↗</span>
+          </a>
+          <a class="track-row" role="listitem" href="#ai-team">
             <div class="track-index-cell"><span class="track-num">2</span></div>
-            <div class="track-art" style="color: #22d3ee; background: radial-gradient(circle at 30% 25%, rgba(34, 211, 238, 0.2), #13161b);">02</div>
+            <div class="track-art" style="color: #22d3ee; background: radial-gradient(circle at 30% 25%, rgba(34, 211, 238, 0.2), #13161b);" aria-hidden="true">02</div>
             <div class="track-main">
               <div class="track-title-line"><h3 class="track-title">AI 自律組織の実験・運用（1人＋15体）</h3><span class="track-cat-pill">AI Organization</span></div>
               <p class="track-desc">MacBook ProとMac miniをTailscaleで常時接続し、開発・監視・マーケ・営業・経営企画までを4ユニット15体で分業・半自動化。</p>
             </div>
             <span class="track-metric">15 AI agents</span>
-            <a class="track-ext-link" href="#ai-team" aria-label="AIチーム体制を見る">↓</a>
-          </div>
+            <span class="track-ext-link" aria-hidden="true">↓</span>
+          </a>
         </div>
       </section>
 
@@ -579,46 +565,6 @@
       </footer>
     </main>
   </div>
-
-  <!-- 8. Bottom Sticky "Now Playing" Bar -->
-  <aside class="now-playing-bar" aria-label="Now Playing ハイライトバー">
-    <div class="np-left">
-      <div id="np-art" class="np-art" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.8"/><rect x="14" y="3" width="7" height="7" rx="1.8"/><rect x="3" y="14" width="7" height="7" rx="1.8"/><rect x="14" y="14" width="7" height="7" rx="1.8"/></svg>
-      </div>
-      <div class="np-meta">
-        <p id="np-title" class="np-title">Now Building: こまらない — 17本公開中</p>
-        <p id="np-sub" class="np-sub">自社 iOS アプリブランド · US展開 8本</p>
-      </div>
-      <span id="np-eq" class="eq-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-    </div>
-
-    <div class="np-center">
-      <div class="np-controls">
-        <button id="np-prev" class="np-icon-btn np-prev-btn" type="button" aria-label="前のハイライト">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg>
-        </button>
-        <button id="np-play" class="np-play-btn" type="button" aria-label="再生 / 一時停止">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.6-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"/></svg>
-        </button>
-        <button id="np-next" class="np-icon-btn" type="button" aria-label="次のハイライト">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg>
-        </button>
-      </div>
-      <div class="np-progress-row">
-        <span id="np-elapsed" class="np-time">0:01</span>
-        <div id="np-progress-track" class="np-progress-track" role="progressbar" aria-label="ハイライト再生位置" aria-valuemin="0" aria-valuemax="100" aria-valuenow="24">
-          <div id="np-progress-fill" class="np-progress-fill"></div>
-        </div>
-        <span id="np-duration" class="np-time">0:06</span>
-      </div>
-    </div>
-
-    <div class="np-right">
-      <span id="np-queue-label" class="np-queue-label">01 / 05</span>
-      <a id="np-open-btn" class="np-open-btn" href="https://komaranai.com/" target="_blank" rel="noopener noreferrer">開く ↗</a>
-    </div>
-  </aside>
 
   <script src="./app.js" defer></script>
 </body>

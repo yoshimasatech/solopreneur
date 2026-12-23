@@ -13,8 +13,8 @@
 ```text
 .
 ├── index.html          # メインページ（SEO / no-JS フォールバック付き）
-├── styles.css          # オブシディアン・ダークスタジオUI（デスクトップ2カラム＋モバイルミニプレイヤー）
-├── app.js              # data.json 読み込み・3Dドットマトリクス地球儀・Tailscaleトポロジー・絞り込みUI・Now Playing制御
+├── styles.css          # オブシディアン・ダークスタジオUI（デスクトップ2カラム＋モバイル最適化）
+├── app.js              # data.json 読み込み・3Dドットマトリクス地球儀・Tailscaleトポロジー・絞り込みUI
 ├── data.json           # 5本柱・インフラ構成・AIチーム15体・公開アプリ17本・Now の単一データソース
 ├── assets/icons/*.png  # 公開中の自社iOSアプリ17本の公式アプリアイコン
 ├── favicon.svg         # オリジナル幾何学ブランドエンブレム

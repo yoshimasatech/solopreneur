@@ -1,9 +1,6 @@
 (() => {
   'use strict';
 
-  const PLAY_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.6-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"/></svg>';
-  const PAUSE_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>';
-
   // Cohesive 1.5px-stroke minimalist geometric SVGs
   const ICONS = {
     apps: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.8"/><rect x="14" y="3" width="7" height="7" rx="1.8"/><rect x="3" y="14" width="7" height="7" rx="1.8"/><rect x="14" y="14" width="7" height="7" rx="1.8"/></svg>',
@@ -46,167 +43,6 @@
   }
 
   // =========================================================
-  // NOW PLAYING CONTROLLER
-  // =========================================================
-  const playerState = {
-    queue: [],
-    currentIndex: 0,
-    isPlaying: false,
-    progress: 24,
-    durationSec: 6,
-    timerId: null
-  };
-
-  function updateNowPlayingUI() {
-    const track = playerState.queue[playerState.currentIndex];
-    if (!track) return;
-
-    const artEl = document.getElementById('np-art');
-    const titleEl = document.getElementById('np-title');
-    const subEl = document.getElementById('np-sub');
-    const eqEl = document.getElementById('np-eq');
-    const playBtn = document.getElementById('np-play');
-    const heroPlayBtn = document.getElementById('hero-play-btn');
-    const fillEl = document.getElementById('np-progress-fill');
-    const trackBar = document.getElementById('np-progress-track');
-    const elapsedEl = document.getElementById('np-elapsed');
-    const queueLabelEl = document.getElementById('np-queue-label');
-    const openBtn = document.getElementById('np-open-btn');
-
-    if (artEl) {
-      artEl.style.color = track.art.color || '#34d399';
-      artEl.style.background = `radial-gradient(circle at 30% 25%, ${track.art.tint || 'rgba(29, 185, 84, 0.18)'}, #13161b)`;
-      artEl.innerHTML = getIcon(track.art.icon);
-    }
-    if (titleEl) titleEl.textContent = track.title;
-    if (subEl) subEl.textContent = track.sub;
-    if (eqEl) eqEl.classList.toggle('is-playing', playerState.isPlaying);
-
-    if (playBtn) {
-      playBtn.innerHTML = playerState.isPlaying ? PAUSE_SVG : PLAY_SVG;
-      playBtn.setAttribute('aria-label', playerState.isPlaying ? '一時停止' : '再生');
-    }
-    if (heroPlayBtn) {
-      heroPlayBtn.innerHTML = playerState.isPlaying ? PAUSE_SVG : PLAY_SVG;
-      heroPlayBtn.setAttribute(
-        'aria-label',
-        playerState.isPlaying ? 'ハイライトツアーを一時停止' : 'ハイライトツアーを再生'
-      );
-    }
-
-    const pct = Math.max(0, Math.min(100, playerState.progress));
-    if (fillEl) fillEl.style.width = `${pct}%`;
-    if (trackBar) trackBar.setAttribute('aria-valuenow', String(Math.round(pct)));
-
-    if (elapsedEl) {
-      const sec = Math.floor((pct / 100) * playerState.durationSec);
-      elapsedEl.textContent = `0:0${Math.min(sec, playerState.durationSec)}`;
-    }
-
-    if (queueLabelEl) {
-      const cur = String(playerState.currentIndex + 1).padStart(2, '0');
-      const tot = String(playerState.queue.length).padStart(2, '0');
-      queueLabelEl.textContent = `${cur} / ${tot}`;
-    }
-
-    if (openBtn) {
-      openBtn.setAttribute('href', track.url || '#top');
-      const isExternal = (track.url || '').startsWith('http');
-      if (isExternal) {
-        openBtn.setAttribute('target', '_blank');
-        openBtn.setAttribute('rel', 'noopener noreferrer');
-        openBtn.textContent = '開く ↗';
-      } else {
-        openBtn.removeAttribute('target');
-        openBtn.removeAttribute('rel');
-        openBtn.textContent = '見る ↓';
-      }
-    }
-
-    document.querySelectorAll('#pillars-tracklist .track-row').forEach((row) => {
-      const idx = Number(row.getAttribute('data-queue-index'));
-      const isActive = idx === playerState.currentIndex;
-      row.classList.toggle('is-active', isActive);
-      const eq = row.querySelector('.track-active-eq');
-      if (eq) eq.classList.toggle('is-playing', isActive && playerState.isPlaying);
-    });
-  }
-
-  function startPlaybackTimer() {
-    stopPlaybackTimer();
-    const tickMs = 120;
-    const step = (tickMs / (playerState.durationSec * 1000)) * 100;
-    playerState.timerId = window.setInterval(() => {
-      playerState.progress += step;
-      if (playerState.progress >= 100) {
-        playerState.progress = 0;
-        playerState.currentIndex = (playerState.currentIndex + 1) % playerState.queue.length;
-      }
-      updateNowPlayingUI();
-    }, tickMs);
-  }
-
-  function stopPlaybackTimer() {
-    if (playerState.timerId !== null) {
-      window.clearInterval(playerState.timerId);
-      playerState.timerId = null;
-    }
-  }
-
-  function setPlaying(nextState) {
-    playerState.isPlaying = nextState;
-    if (playerState.isPlaying) {
-      startPlaybackTimer();
-    } else {
-      stopPlaybackTimer();
-    }
-    updateNowPlayingUI();
-  }
-
-  function selectQueueTrack(index, autoPlay = true) {
-    if (!playerState.queue.length) return;
-    playerState.currentIndex = (index + playerState.queue.length) % playerState.queue.length;
-    playerState.progress = 0;
-    if (autoPlay) {
-      setPlaying(true);
-    } else {
-      updateNowPlayingUI();
-    }
-  }
-
-  function initPlayerControls() {
-    const heroPlayBtn = document.getElementById('hero-play-btn');
-    const playBtn = document.getElementById('np-play');
-    const prevBtn = document.getElementById('np-prev');
-    const nextBtn = document.getElementById('np-next');
-    const progressTrack = document.getElementById('np-progress-track');
-
-    const togglePlay = () => setPlaying(!playerState.isPlaying);
-    if (heroPlayBtn) heroPlayBtn.addEventListener('click', togglePlay);
-    if (playBtn) playBtn.addEventListener('click', togglePlay);
-
-    if (prevBtn) {
-      prevBtn.addEventListener('click', () => {
-        selectQueueTrack(playerState.currentIndex - 1, playerState.isPlaying);
-      });
-    }
-    if (nextBtn) {
-      nextBtn.addEventListener('click', () => {
-        selectQueueTrack(playerState.currentIndex + 1, playerState.isPlaying);
-      });
-    }
-    if (progressTrack) {
-      progressTrack.addEventListener('click', (event) => {
-        const rect = progressTrack.getBoundingClientRect();
-        if (!rect.width) return;
-        const pct = ((event.clientX - rect.left) / rect.width) * 100;
-        playerState.progress = Math.max(0, Math.min(100, pct));
-        updateNowPlayingUI();
-      });
-    }
-  }
-
-  // =========================================================
   // SCROLL SPY
   // =========================================================
   function initScrollSpy() {
@@ -225,6 +61,10 @@
     if ('IntersectionObserver' in window) {
       const observer = new IntersectionObserver(
         (entries) => {
+          if (window.scrollY < 160) {
+            setActive('top');
+            return;
+          }
           const visible = entries
             .filter((e) => e.isIntersecting)
             .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
@@ -925,9 +765,6 @@
   // RENDER HERO, SIDEBAR, PILLARS, AI TEAM, APPS, NOW
   // =========================================================
   function renderHeroAndSidebar(data) {
-    const verifiedEl = document.getElementById('verified-label');
-    if (verifiedEl && data.meta?.verifiedLabel) verifiedEl.textContent = data.meta.verifiedLabel;
-
     const titleEl = document.getElementById('hero-display-title');
     if (titleEl && data.hero?.displayName) titleEl.textContent = data.hero.displayName;
 
@@ -976,32 +813,21 @@
     }
   }
 
-  function renderPillarsTracklist(data) {
+  function renderPillars(data) {
     const container = document.getElementById('pillars-tracklist');
     if (!container || !Array.isArray(data.pillars)) return;
 
-    playerState.queue = data.pillars.map((pillar) => ({
-      title: pillar.nowPlayingTitle || pillar.title,
-      sub: pillar.nowPlayingSub || pillar.description,
-      url: pillar.link?.url || '#pillars',
-      art: pillar.art || { color: '#34d399', tint: 'rgba(29, 185, 84, 0.16)', icon: 'apps' }
-    }));
-
     container.innerHTML = data.pillars
-      .map((pillar, idx) => {
-        const isExternal = pillar.link?.url?.startsWith('http');
+      .map((pillar) => {
+        const href = pillar.link?.url || '#pillars';
+        const isExternal = href.startsWith('http');
         const linkAttrs = isExternal ? ' target="_blank" rel="noopener noreferrer"' : '';
         const linkGlyph = isExternal ? '↗' : '↓';
-        const linkHtml = pillar.link
-          ? `<a class="track-ext-link" href="${escapeHtml(pillar.link.url)}"${linkAttrs} aria-label="${escapeHtml(pillar.link.label)} を開く">${linkGlyph}</a>`
-          : '<span></span>';
 
         return `
-          <div class="track-row${idx === 0 ? ' is-active' : ''}" role="listitem" tabindex="0" data-queue-index="${idx}">
+          <a class="track-row" role="listitem" href="${escapeHtml(href)}"${linkAttrs}>
             <div class="track-index-cell">
               <span class="track-num">${escapeHtml(pillar.number)}</span>
-              <span class="track-hover-play" aria-hidden="true">${PLAY_SVG}</span>
-              <span class="track-active-eq eq-bars" aria-hidden="true"><span></span><span></span><span></span></span>
             </div>
             <div class="track-art" style="color: ${escapeHtml(pillar.art.color)}; background: radial-gradient(circle at 30% 25%, ${escapeHtml(pillar.art.tint)}, #13161b);" aria-hidden="true">
               ${getIcon(pillar.art.icon)}
@@ -1014,33 +840,10 @@
               <p class="track-desc">${escapeHtml(pillar.description)}</p>
             </div>
             <span class="track-metric">${escapeHtml(pillar.metric)}</span>
-            ${linkHtml}
-          </div>`;
+            <span class="track-ext-link" aria-hidden="true">${linkGlyph}</span>
+          </a>`;
       })
       .join('');
-
-    container.addEventListener('click', (event) => {
-      if (event.target.closest('a.track-ext-link')) return;
-      const row = event.target.closest('.track-row');
-      if (!row) return;
-      const idx = Number(row.getAttribute('data-queue-index'));
-      if (idx === playerState.currentIndex && playerState.isPlaying) {
-        setPlaying(false);
-      } else {
-        selectQueueTrack(idx, true);
-      }
-    });
-
-    container.addEventListener('keydown', (event) => {
-      if (event.key !== 'Enter' && event.key !== ' ') return;
-      const row = event.target.closest('.track-row');
-      if (!row || event.target.closest('a')) return;
-      event.preventDefault();
-      const idx = Number(row.getAttribute('data-queue-index'));
-      selectQueueTrack(idx, true);
-    });
-
-    updateNowPlayingUI();
   }
 
   function renderAiTeam(data) {
@@ -1112,7 +915,7 @@
       agentsGrid.innerHTML = visible
         .map(
           (agent) => `
-          <article class="agent-card" tabindex="0" data-agent-name="${escapeHtml(agent.name)}" data-agent-role="${escapeHtml(agent.role)}" data-agent-color="${escapeHtml(agent.accent)}" data-agent-tint="${escapeHtml(agent.tint)}" data-agent-icon="${escapeHtml(agent.icon)}">
+          <article class="agent-card">
             <div class="agent-card-top">
               <div class="agent-avatar" style="color: ${escapeHtml(agent.accent)}; background: radial-gradient(circle at 30% 25%, ${escapeHtml(agent.tint)}, #0c0e11);" aria-hidden="true">
                 ${getIcon(agent.icon)}
@@ -1138,34 +941,6 @@
       activeUnit = btn.getAttribute('data-unit') || 'all';
       drawFilters();
       drawAgents();
-    });
-
-    agentsGrid.addEventListener('click', (event) => {
-      const card = event.target.closest('.agent-card');
-      if (!card) return;
-      const name = card.getAttribute('data-agent-name');
-      const role = card.getAttribute('data-agent-role');
-      const color = card.getAttribute('data-agent-color');
-      const tint = card.getAttribute('data-agent-tint');
-      const icon = card.getAttribute('data-agent-icon');
-
-      const artEl = document.getElementById('np-art');
-      const titleEl = document.getElementById('np-title');
-      const subEl = document.getElementById('np-sub');
-      const openBtn = document.getElementById('np-open-btn');
-      if (artEl && color) {
-        artEl.style.color = color;
-        artEl.style.background = `radial-gradient(circle at 30% 25%, ${tint || 'rgba(52,211,153,0.16)'}, #13161b)`;
-        artEl.innerHTML = getIcon(icon);
-      }
-      if (titleEl && name) titleEl.textContent = `AI Agent: ${name}`;
-      if (subEl && role) subEl.textContent = role;
-      if (openBtn) {
-        openBtn.setAttribute('href', '#ai-team');
-        openBtn.removeAttribute('target');
-        openBtn.removeAttribute('rel');
-        openBtn.textContent = 'AI体制 ↓';
-      }
     });
 
     drawFilters();
@@ -1302,7 +1077,6 @@
   }
 
   async function init() {
-    initPlayerControls();
     initScrollSpy();
 
     try {
@@ -1310,7 +1084,7 @@
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
       renderHeroAndSidebar(data);
-      renderPillarsTracklist(data);
+      renderPillars(data);
       renderInfrastructure(data);
       renderAiTeam(data);
       renderAppsShelf(data);
